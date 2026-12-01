@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CGPA Calculator</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;800&display=swap">
+<style>
+/* VOICE everyday: a study tool students use before results day
+   IDEA a university grade sheet: numbered course rows, credit and grade point columns, totals ruled off at the bottom
+   PICTURE the live result: a 0.00 to 4.00 grade-point dial with the CGPA large inside it, plus the worked sum
+   COLOUR pale pink ground, near-black ink, teal for the result and actions, claret for errors and delete
+   TYPE Libre Franklin 800 for title and the big number, Libre Franklin for text
+   LAYOUT laptop: pair entry sheet left, sticky result card right; phone: title, slim result bar, sheet, review table */
+:root{color-scheme:light dark;--bg:light-dark(#ffe3dc,#1c1512);--card:light-dark(#fff7f4,#26201c);--ink:light-dark(#1a1817,#f3ebe6);--soft:light-dark(#6b5f5a,#b9aca5);--line:light-dark(#efc9be,#45362f);--teal:light-dark(#0d7680,#4fc0c8);--teal-bg:light-dark(#d5ecec,#123c3f);--claret:light-dark(#990f3d,#ff7aa3);--claret-bg:light-dark(#fbdde5,#3d1622);--track:light-dark(#f5d3c9,#3a2e28)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Libre Franklin",system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,48px) 56px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:1240px;margin:0 auto}
+h1{font-weight:800;font-size:clamp(34px,5vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0}
+.intro{margin:8px 0 22px;color:var(--soft);max-width:62ch}
+h2{font-size:20px;font-weight:800;letter-spacing:-.01em;margin:0}
+.grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.setup{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-bottom:16px}
+.setup label{display:flex;flex-direction:column;gap:4px;font-weight:600;font-size:14px}
+input{font:16px "Libre Franklin",sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:7px;padding:9px 10px;width:100%}
+input:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px var(--teal-bg)}
+input.bad{border-color:var(--claret);background:var(--claret-bg)}
+.setup input{width:110px}
+button{font:600 15px "Libre Franklin",sans-serif;border-radius:7px;padding:9px 14px;cursor:pointer;border:1.5px solid var(--teal);background:var(--teal);color:var(--card);min-height:42px}
+button.ghost{background:transparent;color:var(--teal)}
+button.del{border-color:var(--claret);background:transparent;color:var(--claret)}
+button.del.solid{background:var(--claret);color:var(--card)}
+button:hover{filter:brightness(1.08)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.note{font-size:14px;color:var(--soft);margin:0 0 12px}
+.note.ex{color:var(--teal);font-weight:600}
+.sheet{display:flex;flex-direction:column}
+.row{display:grid;grid-template-columns:62px minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr) 42px;gap:10px;align-items:start;padding:10px 0;border-top:1px solid var(--line)}
+.row.head{border-top:0;padding:0 0 6px;font-size:13px;font-weight:600;color:var(--soft)}
+.num{font-weight:800;font-size:17px;padding-top:8px;white-space:nowrap}
+.err{font-size:13px;color:var(--claret);margin-top:3px;min-height:0}
+.x{min-height:42px;padding:0;width:42px;font-size:20px;line-height:1}
+.flash{animation:flash 1.2s ease-out}
+@keyframes flash{from{background:var(--teal-bg)}to{background:transparent}}
+.addbar{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.result{position:sticky;top:calc(env(safe-area-inset-top,0px) + 16px)}
+.dial{position:relative;max-width:340px;margin:4px auto 0}
+.dial svg{width:100%;display:block}
+.big{position:absolute;left:0;right:0;bottom:4px;text-align:center}
+.big b{display:block;font-weight:800;font-size:clamp(52px,7vw,72px);line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.big span{font-size:14px;color:var(--soft)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 12px}
+.stat{border-top:2px solid var(--ink);padding-top:6px}
+.stat b{display:block;font-size:24px;font-weight:800;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;color:var(--soft)}
+.sum{font-size:14px;color:var(--soft);overflow-wrap:anywhere;background:var(--bg);border-radius:7px;padding:10px 12px;margin:0}
+.sum b{color:var(--ink)}
+.warn{font-size:14px;color:var(--claret);font-weight:600;margin:10px 0 0}
+.review{margin-top:28px}
+.review .top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th{text-align:left;font-size:13px;font-weight:600;color:var(--soft);padding:8px;border-bottom:2px solid var(--ink)}
+td{padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+tfoot td{font-weight:800;border-bottom:0;border-top:2px solid var(--ink)}
+td.n{white-space:nowrap}
+td.act{white-space:nowrap;text-align:right}
+td.act button{min-height:36px;padding:6px 12px;font-size:14px;margin-left:6px}
+.wbar{height:6px;border-radius:3px;background:var(--track);margin-top:4px;overflow:hidden}
+.wbar i{display:block;height:100%;background:var(--teal)}
+td input{padding:6px 8px;max-width:110px}
+tr.invalid td{color:var(--claret)}
+.empty{padding:22px;text-align:center;color:var(--soft)}
+details{margin-top:24px}
+summary{cursor:pointer;font-weight:600}
+.scale{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:6px;margin-top:10px;font-size:14px}
+.scale div{background:var(--card);border:1px solid var(--line);border-radius:7px;padding:6px 10px;white-space:nowrap}
+.mbar{display:none}
+.ml{display:none;font-size:13px;font-weight:600;color:var(--soft);margin-bottom:2px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}.result{position:static}.mbar{display:flex;position:sticky;top:env(safe-area-inset-top,0px);z-index:5;justify-content:space-between;align-items:center;background:var(--ink);color:var(--bg);border-radius:8px;padding:8px 14px;margin-bottom:14px;font-weight:600}.mbar b{font-size:22px;font-weight:800}}
+@media(max-width:600px){.row{grid-template-columns:44px minmax(0,1fr) minmax(0,1fr) 40px;row-gap:6px}.row .cname{grid-column:2/4;grid-row:1}.row .num{grid-row:1/3}.row .x{grid-row:1/3;align-self:center}.row.head{display:none}.stack thead{display:none}.ml{display:block}.stack tr{display:grid;grid-template-columns:1fr;padding-block:10px;border-bottom:1px solid var(--line)}.stack td:empty{display:none}.stack td{display:flex;justify-content:space-between;gap:10px;border:0;padding:3px 6px}.stack td::before{content:attr(data-l);color:var(--soft);font-weight:600;font-size:13px}.stack td.act{justify-content:flex-end}.stack td.act::before{content:none}.stack tfoot tr{border-top:2px solid var(--ink)}}
+@media(prefers-reduced-motion:reduce){.flash{animation:none}#arc{transition:none!important}}
+</style>
+<style>[hidden]{display:none!important}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
+</head>
+<body>
+<main class="band">
+  <h1>CGPA Calculator</h1>
+  <p class="intro">Enter each course or semester as a credit and GPA pair. Every pair stays editable, and the result updates as you type, using the credit-weighted average.</p>
+  <div class="mbar" aria-hidden="true"><span>CGPA</span><b id="mcgpa">0.00</b><span id="mcred">0 credits</span></div>
+  <div class="grid">
+    <section class="panel" aria-labelledby="h-entry">
+      <form class="setup" id="setup">
+        <label for="count">How many pairs?<input id="count" type="number" min="1" max="100" step="1" inputmode="numeric" placeholder="e.g. 8"></label>
+        <button type="submit">Create fields</button>
+        <span class="err" id="count-err" role="alert"></span>
+      </form>
+      <h2 id="h-entry">Credit and GPA pairs</h2>
+      <p class="note" id="sheet-note"></p>
+      <div class="sheet" id="sheet"></div>
+      <div class="addbar"><button type="button" class="ghost" id="add">+ Add a pair</button><button type="button" class="del" id="reset">Clear all</button></div>
+    </section>
+    <aside class="panel result" aria-labelledby="h-res" aria-live="polite">
+      <h2 id="h-res">Your result</h2>
+      <div class="dial">
+        <svg viewBox="0 0 300 186" role="img" aria-labelledby="dial-t"><title id="dial-t">CGPA on a 0 to 4 scale</title>
+          <path d="M30 160 A120 120 0 0 1 270 160" fill="none" stroke="var(--track)" stroke-width="22" stroke-linecap="round"/>
+          <path id="arc" d="M30 160 A120 120 0 0 1 270 160" fill="none" stroke="var(--teal)" stroke-width="22" stroke-linecap="round" pathLength="100" stroke-dasharray="0 100" style="transition:stroke-dasharray .45s ease-out"/>
+          <g id="ticks" font-size="12" fill="var(--soft)" font-family="Libre Franklin,sans-serif"></g>
+        </svg>
+        <div class="big"><b id="cgpa">0.00</b><span>Final CGPA out of 4.00</span></div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b id="tc">0</b><span>Total credit</span></div>
+        <div class="stat"><b id="tw">0.00</b><span>Total weighted grade points</span></div>
+      </div>
+      <p class="sum" id="sum"></p>
+      <p class="warn" id="warn" hidden></p>
+    </aside>
+  </div>
+
+  <section class="review" aria-labelledby="h-rev">
+    <div class="top"><h2 id="h-rev">Review</h2><button type="button" class="ghost" id="add2">+ Add a pair</button></div>
+    <div class="panel scroll">
+      <table class="stack">
+        <thead><tr><th>Pair</th><th>Course</th><th>Credit</th><th>GPA</th><th>Credit × GPA</th><th></th></tr></thead>
+        <tbody id="tbody"></tbody>
+        <tfoot id="tfoot"></tfoot>
+      </table>
+    </div>
+  </section>
+
+  <details>
+    <summary>Bangladesh UGC uniform grading scale (for reference)</summary>
+    <div class="scale" id="scale"></div>
+  </details>
+</main>
+
+<script>
+{
+const KEY='cgpa-calc-v1';
+const EXAMPLE=[['Semester 1',18,3.45],['Semester 2',19.5,3.62],['Semester 3',18,3.30],['Semester 4',21,3.78]];
+const UGC=[['80% +','A+',4.00],['75–79%','A',3.75],['70–74%','A-',3.50],['65–69%','B+',3.25],['60–64%','B',3.00],['55–59%','B-',2.75],['50–54%','C+',2.50],['45–49%','C',2.25],['40–44%','D',2.00],['below 40%','F',0.00]];
+let uid=0, editing=null, confirmDel=null, isExample=false;
+let pairs=[];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const mk=(name='',credit='',gpa='')=>({id:++uid,name:String(name),credit:String(credit),gpa:String(gpa)});
+const r2=x=>(Math.round((x+Number.EPSILON)*100)/100).toFixed(2);
+const fmt=x=>Number.isInteger(x)?String(x):String(Math.round(x*1000)/1000);
+
+function check(p){
+  const e={};let c=NaN,g=NaN;
+  const cs=p.credit.trim(),gs=p.gpa.trim();
+  if(cs===''){e.credit='Enter a credit'}else{c=Number(cs);if(!isFinite(c))e.credit='Credit must be a number';else if(c<=0)e.credit='Credit must be greater than 0'}
+  if(gs===''){e.gpa='Enter a GPA'}else{g=Number(gs);if(!isFinite(g))e.gpa='GPA must be a number';else if(g<0||g>4)e.gpa='GPA must be 0.00 to 4.00'}
+  return {ok:!e.credit&&!e.gpa,c,g,e,blank:cs===''&&gs===''};
+}
+function totals(){
+  let C=0,W=0,bad=0,blank=0;
+  pairs.forEach(p=>{const v=check(p);if(v.ok){C+=v.c;W+=v.c*v.g}else if(v.blank)blank++;else bad++});
+  return {C,W,cg:C>0?W/C:0,bad,blank};
+}
+function save(){try{localStorage.setItem(KEY,JSON.stringify({pairs:pairs.map(({name,credit,gpa})=>({name,credit,gpa})),isExample}))}catch(e){}}
+function load(){try{const d=JSON.parse(localStorage.getItem(KEY)||'null');if(d&&Array.isArray(d.pairs)&&d.pairs.length){pairs=d.pairs.map(p=>mk(p.name,p.credit,p.gpa));isExample=!!d.isExample;return true}}catch(e){}return false}
+
+function renderSheet(){
+  $('sheet-note').textContent=isExample?'Example data. Change any value, or enter how many pairs you need above to start fresh.':(pairs.length?'Change any field at any time; the result uses the new value straight away.':'');
+  $('sheet-note').className='note'+(isExample?' ex':'');
+  if(!pairs.length){$('sheet').innerHTML='<div class="empty">No pairs yet. Enter how many pairs you have above, or add one.</div>';return}
+  $('sheet').innerHTML='<div class="row head"><span>Pair</span><span>Course or semester (optional)</span><span>Credit</span><span>GPA (0–4)</span><span></span></div>'+pairs.map((p,i)=>{
+    const v=check(p);
+    return `<div class="row" id="row-${p.id}" data-id="${p.id}">
+      <span class="num">${i+1}</span>
+      <label class="cname"><span class="vh" hidden>Course name for pair ${i+1}</span><input id="n-${p.id}" data-f="name" value="${esc(p.name)}" placeholder="e.g. CSE 101" aria-label="Course name, pair ${i+1}"></label>
+      <div><span class="ml">Credit</span><input id="c-${p.id}" data-f="credit" inputmode="decimal" value="${esc(p.credit)}" placeholder="3" aria-label="Credit, pair ${i+1}" class="${p.credit!==''&&v.e.credit?'bad':''}"><div class="err" id="ce-${p.id}">${p.credit!==''&&v.e.credit?esc(v.e.credit):''}</div></div>
+      <div><span class="ml">GPA (0–4)</span><input id="g-${p.id}" data-f="gpa" inputmode="decimal" value="${esc(p.gpa)}" placeholder="3.50" aria-label="GPA, pair ${i+1}" class="${p.gpa!==''&&v.e.gpa?'bad':''}"><div class="err" id="ge-${p.id}">${p.gpa!==''&&v.e.gpa?esc(v.e.gpa):''}</div></div>
+      <button type="button" class="del x" data-del="${p.id}" aria-label="Delete pair ${i+1}">×</button>
+    </div>`}).join('');
+}
+function renderReview(){
+  const t=totals();
+  if(!pairs.length){$('tbody').innerHTML='<tr><td colspan="6" class="empty">Nothing to review yet.</td></tr>';$('tfoot').innerHTML='';return}
+  const maxW=Math.max(1,...pairs.map(p=>{const v=check(p);return v.ok?v.c*v.g:0}));
+  $('tbody').innerHTML=pairs.map((p,i)=>{
+    const v=check(p);
+    if(editing===p.id){
+      return `<tr><td class="n" data-l="Pair">${i+1}</td><td data-l="Course"><input id="en-${p.id}" value="${esc(p.name)}" aria-label="Course name"></td>
+        <td data-l="Credit"><input id="ec-${p.id}" inputmode="decimal" value="${esc(p.credit)}" aria-label="Credit"></td>
+        <td data-l="GPA"><input id="eg-${p.id}" inputmode="decimal" value="${esc(p.gpa)}" aria-label="GPA"></td>
+        <td data-l="Credit × GPA"><span class="err" id="ee-${p.id}"></span></td>
+        <td class="act"><button type="button" data-save="${p.id}">Save</button><button type="button" class="ghost" data-cancel="${p.id}">Cancel</button></td></tr>`}
+    const w=v.ok?v.c*v.g:0;
+    const prod=v.ok?`${fmt(v.c)} × ${r2(v.g)} = <b>${r2(w)}</b><div class="wbar"><i style="width:${(w/maxW*100).toFixed(1)}%"></i></div>`:(v.blank?'Empty':esc(v.e.credit||v.e.gpa));
+    const del=confirmDel===p.id?`<button type="button" class="del solid" data-delyes="${p.id}">Delete pair ${i+1}</button><button type="button" class="ghost" data-delno="${p.id}">Keep</button>`:`<button type="button" class="ghost" data-edit="${p.id}">Edit</button><button type="button" class="del" data-ask="${p.id}">Delete</button>`;
+    return `<tr class="${v.ok?'':'invalid'}"><td class="n" data-l="Pair">${i+1}</td><td data-l="Course">${esc(p.name)||'–'}</td><td class="n" data-l="Credit">${p.credit===''?'–':esc(p.credit)}</td><td class="n" data-l="GPA">${p.gpa===''?'–':esc(p.gpa)}</td><td data-l="Credit × GPA">${prod}</td><td class="act">${del}</td></tr>`}).join('');
+  $('tfoot').innerHTML=`<tr><td data-l="Pairs">${pairs.length}</td><td data-l="">Total</td><td class="n" data-l="Total credit">${fmt(t.C)}</td><td data-l=""></td><td class="n" data-l="Weighted points">${r2(t.W)}</td><td class="n" data-l="CGPA">CGPA ${r2(t.cg)}</td></tr>`;
+}
+function renderResult(){
+  const t=totals();
+  $('cgpa').textContent=r2(t.cg);$('mcgpa').textContent=r2(t.cg);
+  $('tc').textContent=fmt(t.C);$('mcred').textContent=fmt(t.C)+' credits';$('tw').textContent=r2(t.W);
+  $('arc').setAttribute('stroke-dasharray',(Math.min(4,t.cg)/4*100).toFixed(2)+' 100');
+  const ok=pairs.map(check).filter(v=>v.ok);
+  $('sum').innerHTML=ok.length?`(${ok.map(v=>fmt(v.c)+' × '+r2(v.g)).join(' + ')}) ÷ ${fmt(t.C)} = <b>${r2(t.W)} ÷ ${fmt(t.C)} = ${t.C?(t.W/t.C).toFixed(4):'0'}</b>, shown as ${r2(t.cg)}`:'Add at least one complete pair to see the worked sum.';
+  const msg=[];if(t.bad)msg.push(t.bad+(t.bad>1?' pairs have':' pair has')+' an invalid value');if(t.blank)msg.push(t.blank+(t.blank>1?' pairs are':' pair is')+' empty');
+  $('warn').hidden=!msg.length;$('warn').textContent=msg.length?msg.join(' and ')+' and '+(t.bad+t.blank>1?'are':'is')+' not counted.':'';
+}
+function all(){renderSheet();renderReview();renderResult();save()}
+function soft(){renderReview();renderResult();save()}
+function flash(id){const r=$('row-'+id);if(r){r.classList.remove('flash');void r.offsetWidth;r.classList.add('flash')}}
+
+$('setup').addEventListener('submit',e=>{
+  e.preventDefault();const n=Number($('count').value);
+  if(!Number.isInteger(n)||n<1||n>100){$('count-err').textContent='Enter a whole number from 1 to 100';return}
+  $('count-err').textContent='';isExample=false;editing=null;confirmDel=null;
+  pairs=Array.from({length:n},()=>mk());all();const f=$('c-'+pairs[0].id);if(f)f.focus();
+});
+$('sheet').addEventListener('input',e=>{
+  const row=e.target.closest('.row');if(!row)return;const p=pairs.find(x=>x.id==row.dataset.id);if(!p)return;
+  p[e.target.dataset.f]=e.target.value;isExample=false;
+  const v=check(p);
+  [['credit','c','ce'],['gpa','g','ge']].forEach(([f,a,b])=>{const bad=p[f]!==''&&v.e[f];$(a+'-'+p.id).classList.toggle('bad',!!bad);$(b+'-'+p.id).textContent=bad?v.e[f]:''});
+  if(editing===p.id)editing=null;soft();
+});
+function addPair(){isExample=false;const p=mk();pairs.push(p);all();const f=$('c-'+p.id);if(f){f.scrollIntoView({block:'center',behavior:'smooth'});f.focus({preventScroll:true})}}
+$('add').onclick=addPair;$('add2').onclick=addPair;
+$('reset').onclick=e=>{
+  const b=e.currentTarget;
+  if(b.dataset.armed){pairs=[];isExample=false;editing=null;confirmDel=null;delete b.dataset.armed;b.textContent='Clear all';b.classList.remove('solid');all();return}
+  b.dataset.armed='1';b.textContent='Tap again to clear every pair';b.classList.add('solid');
+  setTimeout(()=>{if(b.dataset.armed){delete b.dataset.armed;b.textContent='Clear all';b.classList.remove('solid')}},4000);
+};
+document.addEventListener('click',e=>{
+  const t=e.target.closest('button');if(!t)return;const d=t.dataset;
+  if(d.del){pairs=pairs.filter(p=>p.id!=d.del);all();return}
+  if(d.edit){editing=+d.edit;confirmDel=null;renderReview();const f=$('ec-'+d.edit);if(f)f.focus();return}
+  if(d.cancel){editing=null;renderReview();return}
+  if(d.save){
+    const p=pairs.find(x=>x.id==d.save);const tmp={name:$('en-'+p.id).value,credit:$('ec-'+p.id).value,gpa:$('eg-'+p.id).value};const v=check(tmp);
+    if(!v.ok){$('ee-'+p.id).textContent=v.e.credit||v.e.gpa;return}
+    Object.assign(p,tmp);editing=null;isExample=false;all();flash(p.id);return}
+  if(d.ask){confirmDel=+d.ask;editing=null;renderReview();return}
+  if(d.delno){confirmDel=null;renderReview();return}
+  if(d.delyes){pairs=pairs.filter(p=>p.id!=d.delyes);confirmDel=null;all();return}
+});
+document.addEventListener('keydown',e=>{
+  if(editing&&e.key==='Enter'&&e.target.closest('#tbody')){const b=document.querySelector('[data-save="'+editing+'"]');if(b)b.click()}
+  if(editing&&e.key==='Escape'){editing=null;renderReview()}
+});
+
+$('ticks').innerHTML=[0,1,2,3,4].map(v=>{const a=Math.PI*(1-v/4),r=v%4?138:120,x=150+r*Math.cos(a),y=160-r*Math.sin(a)+(v%4?4:30);return `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="${v===1?'end':v===3?'start':'middle'}">${v.toFixed(2)}</text>`}).join('');
+$('scale').innerHTML=UGC.map(u=>`<div><b>${u[1]}</b> · ${u[2].toFixed(2)} · ${u[0]}</div>`).join('');
+if(!load()){pairs=EXAMPLE.map(x=>mk(...x));isExample=true}
+all();
+}
+</script>
+
+</body>
+</html>
