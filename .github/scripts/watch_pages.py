@@ -29,6 +29,19 @@ def page_lines(url):
     return keep
 
 
+def reembed():
+    """Keep the copy of the data inside index.html in step with data.json."""
+    if not os.path.exists("index.html"):
+        return
+    page = open("index.html", encoding="utf-8").read()
+    i = page.find("var EMBED = ")
+    j = page.find(";\nfunction start(DATA)", i)
+    if i < 0 or j < 0:
+        return
+    blob = open(DATA, encoding="utf-8").read().replace("</", "<\\/")
+    open("index.html", "w", encoding="utf-8").write(page[: i + len("var EMBED = ")] + blob + page[j:])
+
+
 def main():
     data = json.load(open(DATA, encoding="utf-8"))
     state = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {}
@@ -56,6 +69,7 @@ def main():
     if changed != (data.get("changed") or {}):
         data["changed"] = changed
         json.dump(data, open(DATA, "w", encoding="utf-8"), ensure_ascii=False)
+        reembed()
     json.dump(state, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
     print(f"urls={len(urls)} checked={checked} unreachable={errors} newly_changed={newly} flagged_total={len(changed)}")
 

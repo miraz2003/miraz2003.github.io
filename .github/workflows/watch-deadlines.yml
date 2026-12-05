@@ -25,7 +25,7 @@ jobs:
         run: |
           git config user.name "deadline-watch"
           git config user.email "deadline-watch@users.noreply.github.com"
-          git add data.json .github/watch_state.json
+          git add data.json index.html .github/watch_state.json
           if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
           git commit -m "Daily check of official deadline pages"
           git pull --rebase origin main
