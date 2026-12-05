@@ -1,7 +1,7 @@
 name: Watch official deadline pages
 on:
   schedule:
-    - cron: "41 0 * * *"   # every day, 06:41 in Dhaka
+    - cron: "41 0,6,12,18 * * *"   # every 6 hours: 06:41, 12:41, 18:41, 00:41 in Dhaka
   workflow_dispatch:
 permissions:
   contents: write
