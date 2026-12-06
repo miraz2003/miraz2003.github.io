@@ -67,7 +67,8 @@
 "seen": "2026-12-06"
 },
 "https://degrees.asu.edu/masters-phd/major/ASU00/ESRASMS/robotics-and-autonomous-systems-ms": {
-"error": "2026-12-06: TimeoutError"
+"fp": "25a8323d041da84a38308c263854f86ce6b06dba7d9aa766f431ef9e0da1079a",
+"seen": "2026-12-06"
 },
 "https://ece.engin.umich.edu/academics/graduate-programs/prospective-grad-students/grad-faqs/": {
 "error": "2026-12-06: HTTPError"
@@ -403,10 +404,12 @@
 "seen": "2026-12-06"
 },
 "https://www.engineering.pitt.edu/academics/graduateadmissions/admissions/admission-deadlines": {
+"error": "2026-12-06: TimeoutError",
 "fp": "62815a8d462d0adf7ddbb12ae546f4d6b7be5c20b943ba754e8510b991fffe84",
 "seen": "2026-12-06"
 },
 "https://www.engineering.pitt.edu/academics/graduateadmissions/admissions/admission-deadlines/": {
+"error": "2026-12-06: TimeoutError",
 "fp": "62815a8d462d0adf7ddbb12ae546f4d6b7be5c20b943ba754e8510b991fffe84",
 "seen": "2026-12-06"
 },
