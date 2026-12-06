@@ -23,6 +23,10 @@
 "fp": "d741b7be48b8d5bc926645d01ab7ab69d623f39c7fdba07cb10bff4393784b6b",
 "seen": "2026-12-06"
 },
+"https://australiaawardssouthasiamongolia.org/scholarships/": {
+"fp": "bf227fce5d2a5c0d376dc178234a7f8220f917b5fbb0e25886fcfa6aab55127e",
+"seen": "2026-12-06"
+},
 "https://autonomy.illinois.edu/education/meng/admissions": {
 "fp": "1177d97fc57c03eb598d8089fb9fd4e13da97f370d2b9bc05b36cf250a8197aa",
 "seen": "2026-12-06"
@@ -37,6 +41,14 @@
 },
 "https://corsi.unibo.it/2cycle/AutomationEngineering/how-to-enrol": {
 "fp": "99f872a8e5ca97a62ae848daddfe940691997f96acb9467619824ee47c160861",
+"seen": "2026-12-06"
+},
+"https://corsi.unibo.it/2cycle/ComputerScienceEngineering/curriculum-intelligent-embedded-systems-eit-digital-track-1": {
+"fp": "baee1abea1f8059ae811faca8b256ede69444b780bfa4de616ebf9f3d31c9ec1",
+"seen": "2026-12-06"
+},
+"https://courses.leeds.ac.uk/f310/embedded-systems-engineering-msc-eng-": {
+"fp": "aa0cabce63a9c43490468b848d0b033a7b070048b8dbdc1222fbbf375e078a13",
 "seen": "2026-12-06"
 },
 "https://cs-mariakirchen.th-deg.de/ki-m-en": {
@@ -54,6 +66,9 @@
 "fp": "9d9527408845dc3bd6828fe25b8462bec7d799a77c6272fc79d03fac805d7f6e",
 "seen": "2026-12-06"
 },
+"https://degrees.asu.edu/masters-phd/major/ASU00/ESRASMS/robotics-and-autonomous-systems-ms": {
+"error": "2026-12-06: TimeoutError"
+},
 "https://ece.engin.umich.edu/academics/graduate-programs/prospective-grad-students/grad-faqs/": {
 "error": "2026-12-06: HTTPError"
 },
@@ -65,9 +80,16 @@
 "fp": "a902fcfe0fba6959b3bda7b881d1dda84d3253ff29aa1345fdb6d5621bb31193",
 "seen": "2026-12-06"
 },
+"https://ece.illinois.edu/admissions/graduate/meng-degree": {
+"fp": "7407597981936a2d879a651d171d5e98fdb2a4243bfa030309866e5dc5819938",
+"seen": "2026-12-06"
+},
 "https://ece.ncsu.edu/grad/apply/": {
 "fp": "c65eb9999482228914c6c46ffa582d366b664e092ee3b5877a0e3f348f330b07",
 "seen": "2026-12-06"
+},
+"https://ece.osu.edu/graduate-admissions": {
+"error": "2026-12-06: HTTPError"
 },
 "https://ece.ubc.ca/graduate/programs/master-engineering/": {
 "fp": "8d987bf3ca11c3c84dc90b5f73154135d56e282f3eaaa0204bad1f4af893cf34",
@@ -85,6 +107,10 @@
 "fp": "930543247747590577d912a850f8de4ac1b81ecb4c9f59ffacefe22c28d76adb",
 "seen": "2026-12-06"
 },
+"https://ece.vt.edu/grad/msadmissions": {
+"fp": "eb6e29865b21aee03a8a64d6ade8c34f388205b9e0e14bda6678cf86554ccbfe",
+"seen": "2026-12-06"
+},
 "https://eecs.berkeley.edu/academics/graduate/industry-programs/meng/": {
 "fp": "b1e13ddb8020cf39f584fdd7dc582c17add534cc22e874940e78777aed54d063",
 "seen": "2026-12-06"
@@ -97,11 +123,35 @@
 "fp": "d14cb5aeba4e4bc3f0d004770cae4ad39054e278054e3d346f0ccfec189d8d30",
 "seen": "2026-12-06"
 },
+"https://engineering.tamu.edu/electrical/admissions-and-aid/graduate-admissions/index.html": {
+"fp": "cc2616d5d838bc0b5919f579cb2272d9578134885c53f86c5e89ad99471bbac7",
+"seen": "2026-12-06"
+},
+"https://engineering.uci.edu/dept/eecs/graduate/index.php": {
+"fp": "3507ebe8bc1d5b63739ecf9b33dfd495bf9f504eb009dbe00765eef667e80190",
+"seen": "2026-12-06"
+},
 "https://gei.insa-toulouse.fr/en/education/master-programs/master-of-science-eseca.html": {
 "error": "2026-12-06: HTTPError"
 },
+"https://grad.rutgers.edu/node/676": {
+"fp": "d3edeafe35e1e8f3c7a11966db22afc403af090089f525ea43df7d4a0c120c9f",
+"seen": "2026-12-06"
+},
 "https://grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-applied-science-electrical-computer-engineering": {
 "fp": "f1b79709223d888de8f90239b203d1a1b12ec26626668ff7640b875bb81a1986",
+"seen": "2026-12-06"
+},
+"https://grad.ucalgary.ca/future-students/explore-programs/electrical-and-computer-engineering-msc-thesis": {
+"fp": "0679e345d41a729f0de1e0a1c778ae72636a28b2ba918ae82df0148c9a122ef6",
+"seen": "2026-12-06"
+},
+"https://grad.usask.ca/programs/electrical-computer-engineering.php": {
+"fp": "fc3b43dcc45f3fb5b9f170ca25cf972dca2357bf93c730812edb10bde428e088",
+"seen": "2026-12-06"
+},
+"https://gradstudies.engineering.utoronto.ca/master-of-engineering-meng/emphasis-in-robotics/": {
+"fp": "67cd579b87e5a51f387d1b5cd63ef30dc86bbae3eb267d9a6cd2f49f5c4b826a",
 "seen": "2026-12-06"
 },
 "https://graduate.carleton.ca/program/electrical-and-computer-engineering-masters-programs/": {
@@ -147,12 +197,24 @@
 "fp": "8ad2702f1cd520b79aa0268f8b89341077e55dee50dddc8e04a19818c265c7f3",
 "seen": "2026-12-06"
 },
+"https://smithengineering.queensu.ca/mme/graduate/masc": {
+"fp": "e055469548f785ad7fd38a068fdbc6121a9fcf78e632fcb59a45084a8c47fb8c",
+"seen": "2026-12-06"
+},
 "https://southafrica.campusfrance.org/node/83": {
 "fp": "e009826b692bc66b3247849162d25511a017029094cf8359b84e79da7e14f261",
 "seen": "2026-12-06"
 },
+"https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence": {
+"fp": "8a701376860ffb279a4e663667e6b813a583b592a7aa0f8e274bb303ba5717bb",
+"seen": "2026-12-06"
+},
 "https://study.ed.ac.uk/programmes/postgraduate-taught/20-signal-processing-and-communications": {
 "fp": "d4d524d792b52de753c5c72b22249cce867e98825048fb30d567fe1ce6891ee5",
+"seen": "2026-12-06"
+},
+"https://study.uq.edu.au/study-options/programs/master-engineering-science-management-5530?year=2027": {
+"fp": "bdb9ac672c1e5a84f497e376505546f427584df91e7694ffb162b365b4c76442",
 "seen": "2026-12-06"
 },
 "https://study.uq.edu.au/study-options/programs/master-philosophy-7500?year=2027": {
@@ -175,12 +237,20 @@
 "fp": "f458925479d9a5c6fbeb90b1d2962e7322cf926b60b74e40b8dd2a748048ca36",
 "seen": "2026-12-06"
 },
+"https://ualberta.ca/en/graduate-programs/master-of-science-electrical-and-computer-engineering.html": {
+"fp": "3a572a0b0ca9825890154e9307356784c2e4bf89295f3b80118fb8eaca55e7ae",
+"seen": "2026-12-06"
+},
 "https://umanitoba.ca/graduate-studies/admissions/programs-of-study/electrical-and-computer-engineering-msc-meng": {
 "fp": "f7fe3e760d8ee3b38706c4ce1a597533ba79dbe1e952fe938cb0d62805a32962",
 "seen": "2026-12-06"
 },
 "https://uni-stuttgart.de/en/study/study-programs/Engineering-Cybernetics-M.Sc.-00001": {
 "fp": "34eb0aa9f14f9ca5e577336885ba5947dd32077019f3d1d69609b29e26303a02",
+"seen": "2026-12-06"
+},
+"https://uni-ulm.de/en/study/application-and-enrolment/masters-programmes/master-communication-and-information-technology": {
+"fp": "30650304f43fc2ca61de8fe27cc67441523c1beaa10263de072442ad91ad8933",
 "seen": "2026-12-06"
 },
 "https://utias.utoronto.ca/admissions": {
@@ -266,11 +336,11 @@
 "seen": "2026-12-06"
 },
 "https://www.curtin.edu.au/study/offering/course-pg-master-of-professional-engineering--mc-proeng/": {
-"fp": "4b7b1c8fadd314095513c230d6ab9b1440da5989f30ef49bd5700d0b4c75517a",
+"fp": "4e75933ad4b4cfc74517ee2e63b6aa170ae974ada899aa481df94720001537ed",
 "seen": "2026-12-06"
 },
 "https://www.curtin.edu.au/study/offering/course-pg-master-of-professional-engineering--mc-proeng/?region=int": {
-"fp": "2ef44948219930635f93fa7e9a8d77c8a040659f826c0b6a10521bc1fb3bf92d",
+"fp": "986d3c5fb1530820bd27c20bbc79682f6aa4944da61590f32abdfc3282a6d5b6",
 "seen": "2026-12-06"
 },
 "https://www.daad.de/en/studying-in-germany/phd-studies-research/phd-germany/detail/8990/?phd-id=8990": {
@@ -286,6 +356,10 @@
 },
 "https://www.ece.ucsd.edu/graduate/graduate-admissions": {
 "fp": "77054cf397f02757395c6473ec45c5b9a1035ead370c75b8fcbf666d01dd15d8",
+"seen": "2026-12-06"
+},
+"https://www.ece.ufl.edu/admissions/graduate": {
+"fp": "2697d2f8d39dbb1ef26e677b6110a1041adfa75fe1a834c236fe36cd3a001d68",
 "seen": "2026-12-06"
 },
 "https://www.ece.utoronto.ca/graduates/degree-programs/masc/": {
@@ -316,6 +390,18 @@
 "fp": "35d5ed9da58bbc1117b20f537da5dedb7cd24f028979562261340b75447466e1",
 "seen": "2026-12-06"
 },
+"https://www.eng.mcmaster.ca/ece/degree-options/electrical-and-computer-engineering-meng/": {
+"fp": "cc22ff505e47b5fbc82d4db2fd2c264e4e57ddd7801a21288cb5b2e87b365df4",
+"seen": "2026-12-06"
+},
+"https://www.eng.uwo.ca/graduate/future-students/Graduate-Degree-Programs/electrical-computer.html": {
+"fp": "8496a5a6b2fd4794e4c72ef7340a358aad16b7a3235188c9567bcac28a00dd84",
+"seen": "2026-12-06"
+},
+"https://www.eng.uwo.ca/graduate/future-students/How-to-Apply-for-Admission/index.html": {
+"fp": "f3cfdc6c31e424565a9bc6b95ca467b75137134111d082de052c0aaff305e5db",
+"seen": "2026-12-06"
+},
 "https://www.engineering.pitt.edu/academics/graduateadmissions/admissions/admission-deadlines": {
 "fp": "62815a8d462d0adf7ddbb12ae546f4d6b7be5c20b943ba754e8510b991fffe84",
 "seen": "2026-12-06"
@@ -328,12 +414,20 @@
 "fp": "db33cc560af343c379a40c613783f78c1a40f4ead9df68253ec5d019e88dcd76",
 "seen": "2026-12-06"
 },
+"https://www.enseeiht.fr/en/training/masters-of-science/eseca-electronic-systems-for-embedded-and-communicating-applications/application-conditions.html": {
+"fp": "8a32e1b897c951ca03b5e5c9aa4fe5198021571333ca81f73eb13c1166da8fa7",
+"seen": "2026-12-06"
+},
 "https://www.gla.ac.uk/postgraduate/taught/electronicselectricalengineering/": {
 "fp": "36c78a25f902dd85f9e90e9f921e9c250fe6cdc2d00b9bc61460981c08895055",
 "seen": "2026-12-06"
 },
 "https://www.gla.ac.uk/postgraduate/taught/electronicselectricalengineering/contact/": {
 "fp": "36c78a25f902dd85f9e90e9f921e9c250fe6cdc2d00b9bc61460981c08895055",
+"seen": "2026-12-06"
+},
+"https://www.gla.ac.uk/postgraduate/taught/roboticsai/": {
+"fp": "641e755b4d1bbed02dcb9b0498916f3255ac97f86c5051486a4fd59fccb6ad49",
 "seen": "2026-12-06"
 },
 "https://www.gla.ac.uk/scholarships/greatscholarships2027/": {
@@ -367,12 +461,19 @@
 "https://www.monash.edu/graduate-apply": {
 "error": "2026-12-06: HTTPError"
 },
+"https://www.monash.edu/study/courses/find-a-course/engineering-science-research-3292/?international=true": {
+"error": "2026-12-06: HTTPError"
+},
 "https://www.mq.edu.au/study/find-a-course/courses/master-of-research-in-science-and-engineering": {
 "fp": "985d521d6be264e208ce46bbf1274f657b2cc90e9c105ffaf884e3cbf84a8290",
 "seen": "2026-12-05"
 },
 "https://www.newcastle.edu.au/degrees/master-professional-engineering-electrical-electronic": {
 "error": "2026-12-06: HTTPError"
+},
+"https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/automation-and-control-engineering": {
+"fp": "c531d03437a60794aa78650a1fe262fa4e741182efc12e4a19d4ab05167c303c",
+"seen": "2026-12-06"
 },
 "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/electronics-engineering": {
 "fp": "c531d03437a60794aa78650a1fe262fa4e741182efc12e4a19d4ab05167c303c",
@@ -414,6 +515,10 @@
 "fp": "e009826b692bc66b3247849162d25511a017029094cf8359b84e79da7e14f261",
 "seen": "2026-12-06"
 },
+"https://www.southampton.ac.uk/courses/internet-of-things-masters-msc": {
+"fp": "cecc52eac9a2dbca99633f2211493d3b658c3ebec8d9e10bf02334bc756ca576",
+"seen": "2026-12-06"
+},
 "https://www.strath.ac.uk/courses/postgraduatetaught/autonomousroboticintelligentsystems/": {
 "fp": "123d5a2c0976843eb5dc0cfa586ab4e938a3c648c60dec160ee3b526c3e1d18c",
 "seen": "2026-12-06"
@@ -438,6 +543,10 @@
 "fp": "fbcb105aaacad62535accf6f0120027762195b2d9d7dadfb3866bbceb7ca519b",
 "seen": "2026-12-06"
 },
+"https://www.surrey.ac.uk/postgraduate/ai-engineering-msc": {
+"fp": "7632a4949318399fc9936e1faad1e4daef984c088334282959d59472ddea43d9",
+"seen": "2026-12-06"
+},
 "https://www.surrey.ac.uk/postgraduate/computer-vision-robotics-and-machine-learning-msc": {
 "fp": "11f42e57fa646678a45d58861b16a13891aabd2c52bb3bf74f164e61b8144dcf",
 "seen": "2026-12-06"
@@ -459,7 +568,8 @@
 "seen": "2026-12-06"
 },
 "https://www.tf.uni-freiburg.de/en/study-programs/embedded-systems/m-sc-embedded-systems-engineering": {
-"error": "2026-12-06: HTTPError"
+"fp": "39ecf0c249e7475daee51bd14a739240717345ad1a16b8c5235164ff1b220fd3",
+"seen": "2026-12-06"
 },
 "https://www.torontomu.ca/graduate/programs/electrical-computer-engineering/": {
 "fp": "2497c86f4f75c78cd1092d0d1349af50b5789c153223b4b58952ebd8d3664393",
@@ -477,8 +587,20 @@
 "fp": "ce1eb2e00d1e72c8723d15c5dfcc01cc1442c26b7be242740addb23081c0441d",
 "seen": "2026-12-05"
 },
+"https://www.umass.edu/engineering/academics/ms-concentration-ai-and-machine-learning": {
+"fp": "12b2edc815257fd9d0815b6738d1d16a46dc1d4b22258c7c30ccb683155c5d05",
+"seen": "2026-12-06"
+},
 "https://www.uni-hannover.de/en/studium/studienangebot/info/studiengang/detail/microelectronics-engineering-electrical-engineering-and-information-technology-track": {
 "fp": "de6da3a49b616c0b3107736d74ab6c4b1e5dcd669a05e6276b7ce4be5b075caf",
+"seen": "2026-12-06"
+},
+"https://www.uni-stuttgart.de/en/study/master-programs/engineering-cybernetics-m.sc./": {
+"fp": "34eb0aa9f14f9ca5e577336885ba5947dd32077019f3d1d69609b29e26303a02",
+"seen": "2026-12-06"
+},
+"https://www.uni-stuttgart.de/en/study/study-programs/Electrical-Engineering-M.Sc.": {
+"fp": "e693cf8de532c6bc09ecd7a60a8159f5fa40a67947129eed76f869ec1f776e79",
 "seen": "2026-12-06"
 },
 "https://www.uni-stuttgart.de/en/study/study-programs/Electrical-Engineering-M.Sc./": {
@@ -486,6 +608,10 @@
 "seen": "2026-12-06"
 },
 "https://www.uni-stuttgart.de/en/study/study-programs/Information-Technology-INFOTECH-M.Sc./": {
+"fp": "97d6dbc02ba133ce31838dd1df98ccbaf764f6122c0a1186a4d274c59fccd736",
+"seen": "2026-12-06"
+},
+"https://www.uni-stuttgart.de/en/study/study-programs/information-technology-infotech-m.sc.": {
 "fp": "97d6dbc02ba133ce31838dd1df98ccbaf764f6122c0a1186a4d274c59fccd736",
 "seen": "2026-12-06"
 },
@@ -513,8 +639,20 @@
 "fp": "d3a212a5a406f49d9e746dd3231aa5354bc544406f546171f4a2a8e28e808903",
 "seen": "2026-12-06"
 },
+"https://www.uts.edu.au/course/C04271": {
+"fp": "0ef330bb340ee5c97cfa4bc43b8df9bf7409db7f3de09798233a527c3f11c2c1",
+"seen": "2026-12-06"
+},
+"https://www.uts.edu.au/courses/master-of-engineering-extension": {
+"fp": "0ef330bb340ee5c97cfa4bc43b8df9bf7409db7f3de09798233a527c3f11c2c1",
+"seen": "2026-12-06"
+},
 "https://www.uts.edu.au/courses/master-of-professional-engineering": {
 "fp": "0ef330bb340ee5c97cfa4bc43b8df9bf7409db7f3de09798233a527c3f11c2c1",
+"seen": "2026-12-06"
+},
+"https://www.uvic.ca/ecs/ece/future/graduate/masc/index.php": {
+"fp": "a4670ebd9e53fc3deb7579b1e42642ba643e47006a0c8e7c77695d7e2b7ffffc",
 "seen": "2026-12-06"
 },
 "https://www.uwindsor.ca/graduate-studies/320/electrical-engineering": {
