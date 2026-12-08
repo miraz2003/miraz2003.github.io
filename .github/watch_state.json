@@ -59,7 +59,7 @@
 "error": "2026-12-08: URLError"
 },
 "https://cscuk.fcdo.gov.uk/shared": {
-"fp": "2aef43af5b98c768004461b88187ca5a108d6ebbb69fc09351105e5bc225df52",
+"fp": "646ec28d7eb7ca00b8cdc947994b337cb4760491ec51ef414c29c203c3b088be",
 "seen": "2026-12-08"
 },
 "https://cse.umn.edu/ece/program-and-admission-faqs": {
@@ -183,7 +183,7 @@
 "seen": "2026-12-08"
 },
 "https://registryservices.ed.ac.uk/student-funding/postgraduate/international/other-funding/doctoral-college": {
-"fp": "56e96b4facb0df89e249740d959dcd7388be8d57c7430d004a7e0924edcf5526",
+"fp": "24f3e8388094411d99b05c913731238b2cb4029153504bb9bd6c4c5748c9370c",
 "seen": "2026-12-08"
 },
 "https://robotics.umich.edu/academics/graduate/admissions/": {
@@ -357,14 +357,15 @@
 "seen": "2026-12-08"
 },
 "https://www.curtin.edu.au/study/offering/course-pg-master-of-professional-engineering--mc-proeng/": {
-"fp": "7681da7bfd1403b171f5f712437dbecf20b3413276304aada79d007783b47468",
+"fp": "87be2cf52c416dba02fd4ee8dfbc4f4457a64a0042fe98ccfb414adba878b8d6",
 "seen": "2026-12-08"
 },
 "https://www.curtin.edu.au/study/offering/course-pg-master-of-professional-engineering--mc-proeng/?region=int": {
-"fp": "1831324eaee6b82be7e559d6e0b3e003782fdb87464f38e1dbb9143d33212ee9",
+"fp": "af58189ea1a63f29901efab2b666653f9e911f2d66678f0c275de2b30086c2c4",
 "seen": "2026-12-08"
 },
 "https://www.daad.de/en/studying-in-germany/phd-studies-research/phd-germany/detail/8990/?phd-id=8990": {
+"error": "2026-12-08: HTTPError",
 "fp": "90b85ca358edce22fd76a99caf46eba70c04643b02a694ff7602aee50638617f",
 "seen": "2026-12-08"
 },
