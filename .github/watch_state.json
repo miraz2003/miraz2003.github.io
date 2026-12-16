@@ -187,7 +187,7 @@
 "error": "2026-12-14: TimeoutError"
 },
 "https://programsandcourses.anu.edu.au/program/MMLCV": {
-"error": "2026-12-14: TimeoutError"
+"error": "2026-12-16: TimeoutError"
 },
 "https://registryservices.ed.ac.uk/student-funding/postgraduate/international/other-funding/doctoral-college": {
 "fp": "e62848e9a31ddbcc09c31ebcc05b842da3cb57d01ab23befdc95d3003e43cff8",
@@ -222,11 +222,11 @@
 "seen": "2026-12-16"
 },
 "https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence": {
-"fp": "72a332aec13236758893e92f265ccce7d9117f69aa7e6766e108742fe40e223e",
+"fp": "8c41cae7a15fda8972e2de80ce13497fe5d31bbac4b04138638d754dfff9a74c",
 "seen": "2026-12-16"
 },
 "https://study.ed.ac.uk/programmes/postgraduate-taught/20-signal-processing-and-communications": {
-"fp": "d4d524d792b52de753c5c72b22249cce867e98825048fb30d567fe1ce6891ee5",
+"fp": "1b140697c9e5a9d44b27a168e77237db99cea860d22ca9599c64532db2ab05b4",
 "seen": "2026-12-16"
 },
 "https://study.uq.edu.au/study-options/programs/master-engineering-science-5528?year=2027": {
@@ -282,7 +282,7 @@
 "seen": "2026-12-16"
 },
 "https://uts.edu.au/course/C03017": {
-"fp": "efda79545b0c183fee49b9a3d354d550d5415c92360d29f2beac679c0fa2e8fe",
+"fp": "c3603caf8d227f3aa9d85720271fa79050c44e89619eef5dec690e24507b75a1",
 "seen": "2026-12-16"
 },
 "https://uwaterloo.ca/electrical-computer-engineering/master-engineering-meng": {
@@ -352,7 +352,7 @@
 "seen": "2026-12-05"
 },
 "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence": {
-"fp": "70b5e0b07fd787933dde381d3a58d1b6206a0ce108724f50b6de4799886eb5c7",
+"fp": "e8742b8d8ead22f0b86872531e71ebb9d7ddaa90617d9a73ae8e42fd1d6b5a3a",
 "seen": "2026-12-16"
 },
 "https://www.cit.tum.de/en/cit/studies/degree-programs/master-microelectronics-chip-design/": {
@@ -372,6 +372,7 @@
 "seen": "2026-12-16"
 },
 "https://www.daad.de/en/studying-in-germany/phd-studies-research/phd-germany/detail/8990/?phd-id=8990": {
+"error": "2026-12-16: HTTPError",
 "fp": "90b85ca358edce22fd76a99caf46eba70c04643b02a694ff7602aee50638617f",
 "seen": "2026-12-16"
 },
@@ -432,10 +433,12 @@
 "seen": "2026-12-16"
 },
 "https://www.engineering.pitt.edu/academics/graduateadmissions/admissions/admission-deadlines": {
+"error": "2026-12-16: TimeoutError",
 "fp": "62815a8d462d0adf7ddbb12ae546f4d6b7be5c20b943ba754e8510b991fffe84",
 "seen": "2026-12-16"
 },
 "https://www.engineering.pitt.edu/academics/graduateadmissions/admissions/admission-deadlines/": {
+"error": "2026-12-16: HTTPError",
 "fp": "62815a8d462d0adf7ddbb12ae546f4d6b7be5c20b943ba754e8510b991fffe84",
 "seen": "2026-12-16"
 },
@@ -480,11 +483,11 @@
 "seen": "2026-12-16"
 },
 "https://www.liverpool.ac.uk/courses/microelectronic-systems-msc-eng": {
-"fp": "477f9677ac7fe12083dfaa195e85cf8d993954b4012c5460a0eecdbc4bd6ade9",
+"fp": "7b4cc03b74829f6c64c7f5a28b0a81f88a0d75ddd76b60cfe67a5fb16b1a9b85",
 "seen": "2026-12-16"
 },
 "https://www.liverpool.ac.uk/courses/microelectronic-systems-msc-eng/2027": {
-"fp": "477f9677ac7fe12083dfaa195e85cf8d993954b4012c5460a0eecdbc4bd6ade9",
+"fp": "7b4cc03b74829f6c64c7f5a28b0a81f88a0d75ddd76b60cfe67a5fb16b1a9b85",
 "seen": "2026-12-16"
 },
 "https://www.manchester.ac.uk/study/masters/courses/list/20967/msc-robotics": {
@@ -562,7 +565,7 @@
 "seen": "2026-12-16"
 },
 "https://www.southampton.ac.uk/courses/internet-of-things-masters-msc": {
-"fp": "cecc52eac9a2dbca99633f2211493d3b658c3ebec8d9e10bf02334bc756ca576",
+"fp": "37d16045c1a2dbf2127e4660219cb9735a7cd7f71742215ac2706d4a6263818e",
 "seen": "2026-12-16"
 },
 "https://www.strath.ac.uk/courses/postgraduatetaught/autonomousroboticintelligentsystems/": {
@@ -718,7 +721,7 @@
 "seen": "2026-12-16"
 },
 "https://www.uwindsor.ca/graduate-studies/320/electrical-engineering": {
-"fp": "e19583f545bb8e5f03e0529e526dc1e0178d26469cf18874573b5a9f43d71a8c",
+"fp": "fc76bda522b5de0a42b750348007fb2f069fed2327d5790c6e7be1f823eacee9",
 "seen": "2026-12-16"
 },
 "https://www.wgtn.ac.nz/study/sq/qualifications/postgraduate/master-of-engineering-practice": {
