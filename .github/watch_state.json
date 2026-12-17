@@ -432,14 +432,12 @@
 "seen": "2026-12-17"
 },
 "https://www.engineering.pitt.edu/academics/graduateadmissions/admissions/admission-deadlines": {
-"error": "2026-12-17: HTTPError",
 "fp": "62815a8d462d0adf7ddbb12ae546f4d6b7be5c20b943ba754e8510b991fffe84",
-"seen": "2026-12-16"
+"seen": "2026-12-17"
 },
 "https://www.engineering.pitt.edu/academics/graduateadmissions/admissions/admission-deadlines/": {
-"error": "2026-12-17: HTTPError",
 "fp": "62815a8d462d0adf7ddbb12ae546f4d6b7be5c20b943ba754e8510b991fffe84",
-"seen": "2026-12-16"
+"seen": "2026-12-17"
 },
 "https://www.engr.washington.edu/graduate-professional/professional-masters/robotics-master": {
 "fp": "db33cc560af343c379a40c613783f78c1a40f4ead9df68253ec5d019e88dcd76",
@@ -668,7 +666,7 @@
 "seen": "2026-12-17"
 },
 "https://www.unipi.it/en/education/courses/master-degree/computer-engineering-wcn-lm-en": {
-"fp": "c290cd6458a445aa76de775788bfcb50b5bd31b1b68f4f2e5190ab1030d1f27a",
+"fp": "9b3c6ffa7f7f4e4a2463220153cfb500282fdd792cf168966eaa7487f7cc6e67",
 "seen": "2026-12-17"
 },
 "https://www.unsw.edu.au/engineering/study-with-us/postgraduate-research/master-of-philosophy": {
@@ -720,7 +718,7 @@
 "seen": "2026-12-17"
 },
 "https://www.uwindsor.ca/graduate-studies/320/electrical-engineering": {
-"fp": "fc76bda522b5de0a42b750348007fb2f069fed2327d5790c6e7be1f823eacee9",
+"fp": "6875720743f488208c725fb27db79c5d6a0454c2f1cf5023c2aef972af9f6406",
 "seen": "2026-12-17"
 },
 "https://www.wgtn.ac.nz/study/sq/qualifications/postgraduate/master-of-engineering-practice": {
