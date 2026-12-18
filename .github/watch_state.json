@@ -71,9 +71,8 @@
 "seen": "2026-12-18"
 },
 "https://degrees.asu.edu/masters-phd/major/ASU00/ESCENCMS": {
-"error": "2026-12-18: TimeoutError",
 "fp": "0258b9d981ee2ff92b554ec033a9d5ad72f6acaba264ee81f75ac5a4c08b9c51",
-"seen": "2026-12-17"
+"seen": "2026-12-18"
 },
 "https://degrees.asu.edu/masters-phd/major/ASU00/ESRASMS/robotics-and-autonomous-systems-ms": {
 "fp": "25a8323d041da84a38308c263854f86ce6b06dba7d9aa766f431ef9e0da1079a",
@@ -283,7 +282,7 @@
 "seen": "2026-12-18"
 },
 "https://uts.edu.au/course/C03017": {
-"fp": "c3603caf8d227f3aa9d85720271fa79050c44e89619eef5dec690e24507b75a1",
+"fp": "efda79545b0c183fee49b9a3d354d550d5415c92360d29f2beac679c0fa2e8fe",
 "seen": "2026-12-18"
 },
 "https://uwaterloo.ca/electrical-computer-engineering/master-engineering-meng": {
@@ -365,14 +364,15 @@
 "seen": "2026-12-18"
 },
 "https://www.curtin.edu.au/study/offering/course-pg-master-of-professional-engineering--mc-proeng/": {
-"fp": "ba86f71e19110d918e78b71cc3f61e98cc76be51f8f12a15a5db5335b4570789",
+"fp": "772c16793a264ec8b00893be9150b80fd2e120815ce4b75d87590911723a3c18",
 "seen": "2026-12-18"
 },
 "https://www.curtin.edu.au/study/offering/course-pg-master-of-professional-engineering--mc-proeng/?region=int": {
-"fp": "e88726a91470e97caec88ff9cd8f219b51b39a54deff149079e534717395ceed",
+"fp": "b97e50dd4459ffc1a05e6cf50251d8733a610f0837ccdec28e9848714f07bf59",
 "seen": "2026-12-18"
 },
 "https://www.daad.de/en/studying-in-germany/phd-studies-research/phd-germany/detail/8990/?phd-id=8990": {
+"error": "2026-12-18: HTTPError",
 "fp": "90b85ca358edce22fd76a99caf46eba70c04643b02a694ff7602aee50638617f",
 "seen": "2026-12-18"
 },
@@ -461,24 +461,20 @@
 "seen": "2026-12-18"
 },
 "https://www.gla.ac.uk/postgraduate/taught/electronicselectricalengineering/": {
-"error": "2026-12-18: TimeoutError",
 "fp": "36c78a25f902dd85f9e90e9f921e9c250fe6cdc2d00b9bc61460981c08895055",
-"seen": "2026-12-17"
+"seen": "2026-12-18"
 },
 "https://www.gla.ac.uk/postgraduate/taught/electronicselectricalengineering/contact/": {
-"error": "2026-12-18: TimeoutError",
 "fp": "36c78a25f902dd85f9e90e9f921e9c250fe6cdc2d00b9bc61460981c08895055",
-"seen": "2026-12-17"
+"seen": "2026-12-18"
 },
 "https://www.gla.ac.uk/postgraduate/taught/roboticsai/": {
-"error": "2026-12-18: TimeoutError",
 "fp": "641e755b4d1bbed02dcb9b0498916f3255ac97f86c5051486a4fd59fccb6ad49",
-"seen": "2026-12-17"
+"seen": "2026-12-18"
 },
 "https://www.gla.ac.uk/scholarships/greatscholarships2027/": {
-"error": "2026-12-18: TimeoutError",
 "fp": "a6da597a095f11ad5a6316459621bc9c779e2f1e2d52549bdb82b586960ecb24",
-"seen": "2026-12-17"
+"seen": "2026-12-18"
 },
 "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-applied-science-electrical-computer-engineering": {
 "fp": "f1b79709223d888de8f90239b203d1a1b12ec26626668ff7640b875bb81a1986",
@@ -539,7 +535,7 @@
 "seen": "2026-12-15"
 },
 "https://www.polito.it/didattica/dottorato-di-ricerca-e-scuola-di-specializzazione/ammissione-al-dottorato/ammissione/bando-di-concorso": {
-"fp": "baf6781397f4d8b74ac7dfdd7dd67f7b3d009c08aacbca2ef782c4589480b26d",
+"fp": "589e88a64b6f6220f8e3a1314a9aaf62d1ca262e41748b96a7c548a5b6bf4a4f",
 "seen": "2026-12-18"
 },
 "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/studiengaenge/liste-aktuelle-studiengaenge/studiengangbeschreibung/~bhgmrb/elektrotechnik-informationstechnik-und-/?lidx=1": {
@@ -568,7 +564,7 @@
 },
 "https://www.southampton.ac.uk/courses/internet-of-things-masters-msc": {
 "fp": "cecc52eac9a2dbca99633f2211493d3b658c3ebec8d9e10bf02334bc756ca576",
-"seen": "2026-12-17"
+"seen": "2026-12-18"
 },
 "https://www.strath.ac.uk/courses/postgraduatetaught/autonomousroboticintelligentsystems/": {
 "fp": "123d5a2c0976843eb5dc0cfa586ab4e938a3c648c60dec160ee3b526c3e1d18c",
@@ -620,7 +616,7 @@
 "seen": "2026-12-18"
 },
 "https://www.tf.uni-freiburg.de/en/study-programs/embedded-systems/m-sc-embedded-systems-engineering": {
-"fp": "4994f96104f25e0598f74e3c6c854cb3c86275034657d9a9ceadaa50ab8a3e5f",
+"fp": "a435cd8157f66c775f78f5ad5aa5c43452638cefa4d90c4b15c1ece82e13458b",
 "seen": "2026-12-18"
 },
 "https://www.torontomu.ca/graduate/programs/electrical-computer-engineering/": {
