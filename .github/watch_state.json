@@ -364,11 +364,11 @@
 "seen": "2026-12-20"
 },
 "https://www.curtin.edu.au/study/offering/course-pg-master-of-professional-engineering--mc-proeng/": {
-"fp": "d4064c4dfc05fd4de440bcc1152ed4f7f89d1dbc30c94a76709c39a379ab8af9",
+"fp": "bfdcffd7c0cc199c06cb64064cbe71c1c3f0217bc8384f878b7a9a4c830a0f58",
 "seen": "2026-12-20"
 },
 "https://www.curtin.edu.au/study/offering/course-pg-master-of-professional-engineering--mc-proeng/?region=int": {
-"fp": "adf96ddc0732d91d09d5de1f890d239c12360757a42cf07d5c1e5fd978b6df9d",
+"fp": "eeb8b1284cc073e2aada2247f14b7a247e0707432a75a4ed094f458a7c4c2086",
 "seen": "2026-12-20"
 },
 "https://www.daad.de/en/studying-in-germany/phd-studies-research/phd-germany/detail/8990/?phd-id=8990": {
@@ -543,6 +543,7 @@
 "seen": "2026-12-20"
 },
 "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/studiengaenge/liste-aktuelle-studiengaenge/studiengangbeschreibung/~bhgyzl/elektrotechnik-informationstechnik-und-/?lidx=1": {
+"error": "2026-12-20: TimeoutError",
 "fp": "6ff800eae1bd085469fca9ba48dea69f03ce0f3e648f4164995ea5d18b119439",
 "seen": "2026-12-20"
 },
@@ -616,9 +617,8 @@
 "seen": "2026-12-20"
 },
 "https://www.tf.uni-freiburg.de/en/study-programs/embedded-systems/m-sc-embedded-systems-engineering": {
-"error": "2026-12-20: HTTPError",
-"fp": "d1c08b42b73b1e6a470f995f1c4b871fbccb6f49cc58e712afb832f7d561f052",
-"seen": "2026-12-19"
+"fp": "3c161c05b3c40d948015a79a3d265c87ffcf6297a20a6b1b6de6ccb320674645",
+"seen": "2026-12-20"
 },
 "https://www.torontomu.ca/graduate/programs/electrical-computer-engineering/": {
 "fp": "2497c86f4f75c78cd1092d0d1349af50b5789c153223b4b58952ebd8d3664393",
