@@ -28,9 +28,8 @@
 "seen": "2026-12-21"
 },
 "https://autonomy.illinois.edu/education/meng/admissions": {
-"error": "2026-12-21: URLError",
 "fp": "1177d97fc57c03eb598d8089fb9fd4e13da97f370d2b9bc05b36cf250a8197aa",
-"seen": "2026-12-20"
+"seen": "2026-12-21"
 },
 "https://catalog.illinois.edu/graduate/engineering/electrical-computer-engineering-ms/": {
 "fp": "2c096a78b6750752c1a4e6151d9b00caae6294c06b49d0952cb3ee1b1b4a815c",
@@ -53,6 +52,7 @@
 "seen": "2026-12-21"
 },
 "https://courses.leeds.ac.uk/f310/embedded-systems-engineering-msc-eng-": {
+"error": "2026-12-21: HTTPError",
 "fp": "aa0cabce63a9c43490468b848d0b033a7b070048b8dbdc1222fbbf375e078a13",
 "seen": "2026-12-21"
 },
@@ -87,14 +87,12 @@
 "seen": "2026-12-16"
 },
 "https://ece.illinois.edu/academics/grad/meng-campus": {
-"error": "2026-12-21: URLError",
 "fp": "a902fcfe0fba6959b3bda7b881d1dda84d3253ff29aa1345fdb6d5621bb31193",
-"seen": "2026-12-20"
+"seen": "2026-12-21"
 },
 "https://ece.illinois.edu/admissions/graduate/meng-degree": {
-"error": "2026-12-21: URLError",
 "fp": "7407597981936a2d879a651d171d5e98fdb2a4243bfa030309866e5dc5819938",
-"seen": "2026-12-20"
+"seen": "2026-12-21"
 },
 "https://ece.ncsu.edu/grad/apply/": {
 "fp": "461868dbbdc5cafe3923762dff5afc995a1315a722efc02b2cc0fecac1220064",
@@ -187,7 +185,7 @@
 "seen": "2026-12-21"
 },
 "https://programsandcourses.anu.edu.au/2027/program/8715XMPHIL": {
-"error": "2026-12-14: TimeoutError"
+"error": "2026-12-21: TimeoutError"
 },
 "https://programsandcourses.anu.edu.au/program/MMLCV": {
 "error": "2026-12-16: TimeoutError"
@@ -229,7 +227,7 @@
 "seen": "2026-12-21"
 },
 "https://study.ed.ac.uk/programmes/postgraduate-taught/20-signal-processing-and-communications": {
-"fp": "1b140697c9e5a9d44b27a168e77237db99cea860d22ca9599c64532db2ab05b4",
+"fp": "f0e3776764f05794cc24172b67287d211efc4e436edb447866f65e0e78cf670a",
 "seen": "2026-12-21"
 },
 "https://study.uq.edu.au/study-options/programs/master-engineering-science-5528?year=2027": {
@@ -367,11 +365,11 @@
 "seen": "2026-12-21"
 },
 "https://www.curtin.edu.au/study/offering/course-pg-master-of-professional-engineering--mc-proeng/": {
-"fp": "bfdcffd7c0cc199c06cb64064cbe71c1c3f0217bc8384f878b7a9a4c830a0f58",
+"fp": "16948b9fda1e8d66741a35b4c65d9a57509bffcb5a68d9d7324da2173bba89c0",
 "seen": "2026-12-21"
 },
 "https://www.curtin.edu.au/study/offering/course-pg-master-of-professional-engineering--mc-proeng/?region=int": {
-"fp": "eeb8b1284cc073e2aada2247f14b7a247e0707432a75a4ed094f458a7c4c2086",
+"fp": "00965dea29c45944d295c191344ca3cbb8f84c56c8918754a78c2ce52c4a16a3",
 "seen": "2026-12-21"
 },
 "https://www.daad.de/en/studying-in-germany/phd-studies-research/phd-germany/detail/8990/?phd-id=8990": {
@@ -476,7 +474,7 @@
 "seen": "2026-12-21"
 },
 "https://www.gla.ac.uk/scholarships/greatscholarships2027/": {
-"fp": "a6da597a095f11ad5a6316459621bc9c779e2f1e2d52549bdb82b586960ecb24",
+"fp": "c209dfb7af819d99188281871e4fa621d43deae3783f925259d6e84f1848be5e",
 "seen": "2026-12-21"
 },
 "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-applied-science-electrical-computer-engineering": {
@@ -567,7 +565,7 @@
 },
 "https://www.southampton.ac.uk/courses/internet-of-things-masters-msc": {
 "fp": "cecc52eac9a2dbca99633f2211493d3b658c3ebec8d9e10bf02334bc756ca576",
-"seen": "2026-12-18"
+"seen": "2026-12-21"
 },
 "https://www.strath.ac.uk/courses/postgraduatetaught/autonomousroboticintelligentsystems/": {
 "fp": "123d5a2c0976843eb5dc0cfa586ab4e938a3c648c60dec160ee3b526c3e1d18c",
