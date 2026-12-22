@@ -28,6 +28,7 @@
 "seen": "2026-12-22"
 },
 "https://autonomy.illinois.edu/education/meng/admissions": {
+"error": "2026-12-22: URLError",
 "fp": "1177d97fc57c03eb598d8089fb9fd4e13da97f370d2b9bc05b36cf250a8197aa",
 "seen": "2026-12-22"
 },
@@ -75,9 +76,8 @@
 "seen": "2026-12-22"
 },
 "https://degrees.asu.edu/masters-phd/major/ASU00/ESRASMS/robotics-and-autonomous-systems-ms": {
-"error": "2026-12-22: TimeoutError",
 "fp": "25a8323d041da84a38308c263854f86ce6b06dba7d9aa766f431ef9e0da1079a",
-"seen": "2026-12-21"
+"seen": "2026-12-22"
 },
 "https://ece.engin.umich.edu/academics/graduate-programs/prospective-grad-students/grad-faqs/": {
 "error": "2026-12-22: HTTPError"
@@ -87,10 +87,12 @@
 "seen": "2026-12-16"
 },
 "https://ece.illinois.edu/academics/grad/meng-campus": {
+"error": "2026-12-22: URLError",
 "fp": "a902fcfe0fba6959b3bda7b881d1dda84d3253ff29aa1345fdb6d5621bb31193",
 "seen": "2026-12-22"
 },
 "https://ece.illinois.edu/admissions/graduate/meng-degree": {
+"error": "2026-12-22: URLError",
 "fp": "7407597981936a2d879a651d171d5e98fdb2a4243bfa030309866e5dc5819938",
 "seen": "2026-12-22"
 },
@@ -115,6 +117,7 @@
 "seen": "2026-12-22"
 },
 "https://ece.umd.edu/graduate/prospective-students/admissions": {
+"error": "2026-12-22: URLError",
 "fp": "a4fc1be5607d50e0ffd9fdaa89e76b65032b4ec6d1239d7b38e21b789b5f8a9a",
 "seen": "2026-12-22"
 },
@@ -283,7 +286,7 @@
 "seen": "2026-12-22"
 },
 "https://uts.edu.au/course/C03017": {
-"fp": "efda79545b0c183fee49b9a3d354d550d5415c92360d29f2beac679c0fa2e8fe",
+"fp": "c3603caf8d227f3aa9d85720271fa79050c44e89619eef5dec690e24507b75a1",
 "seen": "2026-12-22"
 },
 "https://uwaterloo.ca/electrical-computer-engineering/master-engineering-meng": {
@@ -365,14 +368,15 @@
 "seen": "2026-12-22"
 },
 "https://www.curtin.edu.au/study/offering/course-pg-master-of-professional-engineering--mc-proeng/": {
-"fp": "16948b9fda1e8d66741a35b4c65d9a57509bffcb5a68d9d7324da2173bba89c0",
+"fp": "4002c5087741bbab20468247f6654d07bb2633784ac22f360987adc82c4d59c8",
 "seen": "2026-12-22"
 },
 "https://www.curtin.edu.au/study/offering/course-pg-master-of-professional-engineering--mc-proeng/?region=int": {
-"fp": "00965dea29c45944d295c191344ca3cbb8f84c56c8918754a78c2ce52c4a16a3",
+"fp": "0a085b90ef79beb30077b7e73976fc6c5c490040e73c9fa176a085131c6050c8",
 "seen": "2026-12-22"
 },
 "https://www.daad.de/en/studying-in-germany/phd-studies-research/phd-germany/detail/8990/?phd-id=8990": {
+"error": "2026-12-22: URLError",
 "fp": "47a24e6598139a10836bd751c97d3c45ec0a6042240739282698f82a7afef7ad",
 "seen": "2026-12-22"
 },
@@ -514,9 +518,8 @@
 "seen": "2026-12-05"
 },
 "https://www.newcastle.edu.au/degrees/master-professional-engineering-electrical-electronic": {
-"error": "2026-12-22: HTTPError",
 "fp": "bfd2ef3d9a5b56732c4abc0a1334f540159998f865b5bf3cbbcfa3df40496120",
-"seen": "2026-12-09"
+"seen": "2026-12-22"
 },
 "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/automation-and-control-engineering": {
 "fp": "c531d03437a60794aa78650a1fe262fa4e741182efc12e4a19d4ab05167c303c",
@@ -535,6 +538,7 @@
 "seen": "2026-12-15"
 },
 "https://www.polito.it/didattica/dottorato-di-ricerca-e-scuola-di-specializzazione/ammissione-al-dottorato/ammissione/bando-di-concorso": {
+"error": "2026-12-22: URLError",
 "fp": "589e88a64b6f6220f8e3a1314a9aaf62d1ca262e41748b96a7c548a5b6bf4a4f",
 "seen": "2026-12-22"
 },
@@ -720,7 +724,7 @@
 "seen": "2026-12-22"
 },
 "https://www.uwindsor.ca/graduate-studies/320/electrical-engineering": {
-"fp": "6875720743f488208c725fb27db79c5d6a0454c2f1cf5023c2aef972af9f6406",
+"fp": "ef0e11ef6c2e76ba45eebd51f7a2264dcabf8c9df5bce6e98e59296cc733bbdb",
 "seen": "2026-12-22"
 },
 "https://www.wgtn.ac.nz/study/sq/qualifications/postgraduate/master-of-engineering-practice": {
