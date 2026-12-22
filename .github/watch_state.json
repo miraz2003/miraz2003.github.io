@@ -28,7 +28,6 @@
 "seen": "2026-12-22"
 },
 "https://autonomy.illinois.edu/education/meng/admissions": {
-"error": "2026-12-22: URLError",
 "fp": "1177d97fc57c03eb598d8089fb9fd4e13da97f370d2b9bc05b36cf250a8197aa",
 "seen": "2026-12-22"
 },
@@ -87,12 +86,10 @@
 "seen": "2026-12-16"
 },
 "https://ece.illinois.edu/academics/grad/meng-campus": {
-"error": "2026-12-22: URLError",
 "fp": "a902fcfe0fba6959b3bda7b881d1dda84d3253ff29aa1345fdb6d5621bb31193",
 "seen": "2026-12-22"
 },
 "https://ece.illinois.edu/admissions/graduate/meng-degree": {
-"error": "2026-12-22: URLError",
 "fp": "7407597981936a2d879a651d171d5e98fdb2a4243bfa030309866e5dc5819938",
 "seen": "2026-12-22"
 },
@@ -117,7 +114,6 @@
 "seen": "2026-12-22"
 },
 "https://ece.umd.edu/graduate/prospective-students/admissions": {
-"error": "2026-12-22: URLError",
 "fp": "a4fc1be5607d50e0ffd9fdaa89e76b65032b4ec6d1239d7b38e21b789b5f8a9a",
 "seen": "2026-12-22"
 },
@@ -356,7 +352,7 @@
 "seen": "2026-12-05"
 },
 "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence": {
-"fp": "e8742b8d8ead22f0b86872531e71ebb9d7ddaa90617d9a73ae8e42fd1d6b5a3a",
+"fp": "a87ebe867d8d761613472b15c7142f797afaffc55ddf54c4a5a662c0d99e92c5",
 "seen": "2026-12-22"
 },
 "https://www.cit.tum.de/en/cit/studies/degree-programs/master-microelectronics-chip-design/": {
@@ -376,7 +372,6 @@
 "seen": "2026-12-22"
 },
 "https://www.daad.de/en/studying-in-germany/phd-studies-research/phd-germany/detail/8990/?phd-id=8990": {
-"error": "2026-12-22: URLError",
 "fp": "47a24e6598139a10836bd751c97d3c45ec0a6042240739282698f82a7afef7ad",
 "seen": "2026-12-22"
 },
@@ -518,6 +513,7 @@
 "seen": "2026-12-05"
 },
 "https://www.newcastle.edu.au/degrees/master-professional-engineering-electrical-electronic": {
+"error": "2026-12-22: HTTPError",
 "fp": "bfd2ef3d9a5b56732c4abc0a1334f540159998f865b5bf3cbbcfa3df40496120",
 "seen": "2026-12-22"
 },
@@ -538,8 +534,7 @@
 "seen": "2026-12-15"
 },
 "https://www.polito.it/didattica/dottorato-di-ricerca-e-scuola-di-specializzazione/ammissione-al-dottorato/ammissione/bando-di-concorso": {
-"error": "2026-12-22: URLError",
-"fp": "589e88a64b6f6220f8e3a1314a9aaf62d1ca262e41748b96a7c548a5b6bf4a4f",
+"fp": "e17f2ce1eaa2ab2a83396cb36e60c087d5579a3978fb7e2330baed038f7e1375",
 "seen": "2026-12-22"
 },
 "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/studiengaenge/liste-aktuelle-studiengaenge/studiengangbeschreibung/~bhgmrb/elektrotechnik-informationstechnik-und-/?lidx=1": {
@@ -620,7 +615,7 @@
 "seen": "2026-12-22"
 },
 "https://www.tf.uni-freiburg.de/en/study-programs/embedded-systems/m-sc-embedded-systems-engineering": {
-"fp": "417cd5eff8b58450c4f49ca4425b5eea6cdfa6a4a5e242c3376f946bce2f7a72",
+"fp": "b10f48ea4bfcc7308ce7b91cd0500a55ab3e3aad7ecfe8aea65970a7c9702f13",
 "seen": "2026-12-22"
 },
 "https://www.torontomu.ca/graduate/programs/electrical-computer-engineering/": {
