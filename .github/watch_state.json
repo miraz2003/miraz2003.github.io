@@ -184,10 +184,10 @@
 "seen": "2026-12-23"
 },
 "https://programsandcourses.anu.edu.au/2027/program/8715XMPHIL": {
-"error": "2026-12-21: TimeoutError"
+"error": "2026-12-23: TimeoutError"
 },
 "https://programsandcourses.anu.edu.au/program/MMLCV": {
-"error": "2026-12-16: TimeoutError"
+"error": "2026-12-23: TimeoutError"
 },
 "https://registryservices.ed.ac.uk/student-funding/postgraduate/international/other-funding/doctoral-college": {
 "fp": "e62848e9a31ddbcc09c31ebcc05b842da3cb57d01ab23befdc95d3003e43cff8",
@@ -242,7 +242,7 @@
 "seen": "2026-12-23"
 },
 "https://surrey.ac.uk/postgraduate/electronic-engineering-msc": {
-"fp": "0da5b5e634958dcb6e077e10e1eab3bbf6f337ed38af5b3b7dadc69de1a16806",
+"fp": "61948d533a1a4bbcdcbdc36e8894ba5f5383162bbf14e4107d8c13035ef9bcb6",
 "seen": "2026-12-23"
 },
 "https://sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html": {
@@ -282,7 +282,7 @@
 "seen": "2026-12-23"
 },
 "https://uts.edu.au/course/C03017": {
-"fp": "c3603caf8d227f3aa9d85720271fa79050c44e89619eef5dec690e24507b75a1",
+"fp": "efda79545b0c183fee49b9a3d354d550d5415c92360d29f2beac679c0fa2e8fe",
 "seen": "2026-12-23"
 },
 "https://uwaterloo.ca/electrical-computer-engineering/master-engineering-meng": {
@@ -352,7 +352,7 @@
 "seen": "2026-12-05"
 },
 "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence": {
-"fp": "a87ebe867d8d761613472b15c7142f797afaffc55ddf54c4a5a662c0d99e92c5",
+"fp": "70b5e0b07fd787933dde381d3a58d1b6206a0ce108724f50b6de4799886eb5c7",
 "seen": "2026-12-23"
 },
 "https://www.cit.tum.de/en/cit/studies/degree-programs/master-microelectronics-chip-design/": {
@@ -364,11 +364,11 @@
 "seen": "2026-12-23"
 },
 "https://www.curtin.edu.au/study/offering/course-pg-master-of-professional-engineering--mc-proeng/": {
-"fp": "4002c5087741bbab20468247f6654d07bb2633784ac22f360987adc82c4d59c8",
+"fp": "bb11dfd21cb240f912d04ae04bd741e92c86d6f7c96aff5f4de58f7aab4d12b2",
 "seen": "2026-12-23"
 },
 "https://www.curtin.edu.au/study/offering/course-pg-master-of-professional-engineering--mc-proeng/?region=int": {
-"fp": "0a085b90ef79beb30077b7e73976fc6c5c490040e73c9fa176a085131c6050c8",
+"fp": "09d8a72a214360afd44e84e70c04fff5f5a3f9ff0ce657a24333487ddc432832",
 "seen": "2026-12-23"
 },
 "https://www.daad.de/en/studying-in-germany/phd-studies-research/phd-germany/detail/8990/?phd-id=8990": {
@@ -534,7 +534,7 @@
 "seen": "2026-12-15"
 },
 "https://www.polito.it/didattica/dottorato-di-ricerca-e-scuola-di-specializzazione/ammissione-al-dottorato/ammissione/bando-di-concorso": {
-"fp": "e17f2ce1eaa2ab2a83396cb36e60c087d5579a3978fb7e2330baed038f7e1375",
+"fp": "7dc86be7646003a9c17d67455a9de09b3ccb527f2147dc53c905c3b061c3b1ce",
 "seen": "2026-12-23"
 },
 "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/studiengaenge/liste-aktuelle-studiengaenge/studiengangbeschreibung/~bhgmrb/elektrotechnik-informationstechnik-und-/?lidx=1": {
@@ -590,15 +590,15 @@
 "seen": "2026-12-23"
 },
 "https://www.surrey.ac.uk/postgraduate/ai-engineering-msc": {
-"fp": "d80ed63f4e951ff4df5c4878148fad9115189c02eabd121265a6ba8151edc5d2",
+"fp": "1d0428ef9ef30d9e428390c720a9525a0eed945a656664756961c04a2906a893",
 "seen": "2026-12-23"
 },
 "https://www.surrey.ac.uk/postgraduate/computer-vision-robotics-and-machine-learning-msc": {
-"fp": "04ad797cef3ff22343967ee791a32e82ac93e20161a6d919723ff5cc49c1f8bf",
+"fp": "bcbd748ea4298dce6ade5ece3088d35b4a78edbad554b39489f8b4d6cc1c8eb7",
 "seen": "2026-12-23"
 },
 "https://www.surrey.ac.uk/postgraduate/electronic-engineering-msc": {
-"fp": "0da5b5e634958dcb6e077e10e1eab3bbf6f337ed38af5b3b7dadc69de1a16806",
+"fp": "61948d533a1a4bbcdcbdc36e8894ba5f5383162bbf14e4107d8c13035ef9bcb6",
 "seen": "2026-12-23"
 },
 "https://www.sussex.ac.uk/study/masters/courses/robotics-and-autonomous-systems-msc": {
