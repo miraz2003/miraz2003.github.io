@@ -282,7 +282,7 @@
 "seen": "2026-12-23"
 },
 "https://uts.edu.au/course/C03017": {
-"fp": "efda79545b0c183fee49b9a3d354d550d5415c92360d29f2beac679c0fa2e8fe",
+"fp": "dea9cbe65a9bc46b54e211a1e1c4a028e928094a3548c22fb98e29be3f905974",
 "seen": "2026-12-23"
 },
 "https://uwaterloo.ca/electrical-computer-engineering/master-engineering-meng": {
@@ -352,7 +352,7 @@
 "seen": "2026-12-05"
 },
 "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence": {
-"fp": "70b5e0b07fd787933dde381d3a58d1b6206a0ce108724f50b6de4799886eb5c7",
+"fp": "e8742b8d8ead22f0b86872531e71ebb9d7ddaa90617d9a73ae8e42fd1d6b5a3a",
 "seen": "2026-12-23"
 },
 "https://www.cit.tum.de/en/cit/studies/degree-programs/master-microelectronics-chip-design/": {
@@ -546,6 +546,7 @@
 "seen": "2026-12-23"
 },
 "https://www.sfu.ca/fas/study/future-graduates/apply/engineering-science.html": {
+"error": "2026-12-23: URLError",
 "fp": "b5a743ac2c540b9721820a11fb1d29ee944f842e6e6569a0bb94540ebfad87ad",
 "seen": "2026-12-23"
 },
@@ -562,7 +563,7 @@
 "seen": "2026-12-23"
 },
 "https://www.southampton.ac.uk/courses/internet-of-things-masters-msc": {
-"fp": "cecc52eac9a2dbca99633f2211493d3b658c3ebec8d9e10bf02334bc756ca576",
+"fp": "37d16045c1a2dbf2127e4660219cb9735a7cd7f71742215ac2706d4a6263818e",
 "seen": "2026-12-23"
 },
 "https://www.strath.ac.uk/courses/postgraduatetaught/autonomousroboticintelligentsystems/": {
@@ -615,7 +616,7 @@
 "seen": "2026-12-23"
 },
 "https://www.tf.uni-freiburg.de/en/study-programs/embedded-systems/m-sc-embedded-systems-engineering": {
-"fp": "b10f48ea4bfcc7308ce7b91cd0500a55ab3e3aad7ecfe8aea65970a7c9702f13",
+"fp": "604356b0e5c5a9283cdd89a62422ea377c219683d9fbb520378612b6b860b0b4",
 "seen": "2026-12-23"
 },
 "https://www.torontomu.ca/graduate/programs/electrical-computer-engineering/": {
@@ -699,7 +700,7 @@
 "seen": "2026-12-23"
 },
 "https://www.uts.edu.au/course/C04271": {
-"fp": "c26a9265b97e61d4a11dc98803231a6eb6930aaa2203358ea42fe0e3bbbd4fe7",
+"fp": "c360bda5a0666358f7a0ae1f10a318c4700c8de881c951c0c1aec1d291ecf06a",
 "seen": "2026-12-23"
 },
 "https://www.uts.edu.au/courses/master-of-engineering-extension": {
@@ -707,7 +708,7 @@
 "seen": "2026-12-23"
 },
 "https://www.uts.edu.au/courses/master-of-professional-engineering": {
-"fp": "c26a9265b97e61d4a11dc98803231a6eb6930aaa2203358ea42fe0e3bbbd4fe7",
+"fp": "c360bda5a0666358f7a0ae1f10a318c4700c8de881c951c0c1aec1d291ecf06a",
 "seen": "2026-12-23"
 },
 "https://www.uvic.ca/ecs/ece/future/graduate/masc/index.php": {
