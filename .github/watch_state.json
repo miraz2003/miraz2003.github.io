@@ -364,11 +364,11 @@
 "seen": "2026-12-24"
 },
 "https://www.curtin.edu.au/study/offering/course-pg-master-of-professional-engineering--mc-proeng/": {
-"fp": "bb11dfd21cb240f912d04ae04bd741e92c86d6f7c96aff5f4de58f7aab4d12b2",
+"fp": "e0777c9dbb74b541afcb07bf8ed89dbcd4629c3a10c458447d5fabb728723788",
 "seen": "2026-12-24"
 },
 "https://www.curtin.edu.au/study/offering/course-pg-master-of-professional-engineering--mc-proeng/?region=int": {
-"fp": "09d8a72a214360afd44e84e70c04fff5f5a3f9ff0ce657a24333487ddc432832",
+"fp": "1fa448da5d5b32de6af2cdcea7404b0d88f8e682365b7b68639b4429a6cd55c1",
 "seen": "2026-12-24"
 },
 "https://www.daad.de/en/studying-in-germany/phd-studies-research/phd-germany/detail/8990/?phd-id=8990": {
@@ -449,15 +449,15 @@
 },
 "https://www.fau.eu/degree-program/autonomy-technologies-m-sc/": {
 "fp": "cbcab62d4223f7b65beb160b2bb45fc7b234deeff6fdb3372bcb6a5a7641aeba",
-"seen": "2026-12-23"
+"seen": "2026-12-24"
 },
 "https://www.fau.eu/degree-program/information-and-communication-technology-iuk-m-sc/": {
 "fp": "d94eb68ee6485b8ff0c71f5b3c43aa2461cfb9dda1a61f733d1aaed4615dc234",
-"seen": "2026-12-23"
+"seen": "2026-12-24"
 },
 "https://www.fau.eu/studiengang/information-and-communication-technology-iuk-m-sc/": {
 "fp": "d94eb68ee6485b8ff0c71f5b3c43aa2461cfb9dda1a61f733d1aaed4615dc234",
-"seen": "2026-12-23"
+"seen": "2026-12-24"
 },
 "https://www.gla.ac.uk/postgraduate/taught/electronicselectricalengineering/": {
 "fp": "36c78a25f902dd85f9e90e9f921e9c250fe6cdc2d00b9bc61460981c08895055",
@@ -570,19 +570,16 @@
 "seen": "2026-12-24"
 },
 "https://www.strath.ac.uk/courses/postgraduatetaught/electronicelectricalengineering": {
-"error": "2026-12-24: TimeoutError",
 "fp": "234f0f65db17fbccfe8b3e47cb231ae306fc5b65d720cfc4d27809f5590bab3f",
-"seen": "2026-12-23"
+"seen": "2026-12-24"
 },
 "https://www.strath.ac.uk/courses/postgraduatetaught/electronicelectricalengineering/": {
-"error": "2026-12-24: URLError",
 "fp": "234f0f65db17fbccfe8b3e47cb231ae306fc5b65d720cfc4d27809f5590bab3f",
-"seen": "2026-12-23"
+"seen": "2026-12-24"
 },
 "https://www.strath.ac.uk/studywithus/scholarships/engineeringdeansinternationalexcellenceaward-september2027/": {
-"error": "2026-12-24: URLError",
 "fp": "598e1e0790c32d74df6847fdf7d12176dcfb30494254e4a6fea709331cdf6a40",
-"seen": "2026-12-23"
+"seen": "2026-12-24"
 },
 "https://www.strath.ac.uk/studywithus/scholarships/facultyofengineeringinternationalscholarshippgtseptember2027/": {
 "fp": "64c28c4ec165624bf18b6aa14221099f72d298ee126b3348e770591ca8da873a",
