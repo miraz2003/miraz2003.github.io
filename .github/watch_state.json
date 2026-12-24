@@ -71,6 +71,7 @@
 "seen": "2026-12-24"
 },
 "https://degrees.asu.edu/masters-phd/major/ASU00/ESCENCMS": {
+"error": "2026-12-24: TimeoutError",
 "fp": "0258b9d981ee2ff92b554ec033a9d5ad72f6acaba264ee81f75ac5a4c08b9c51",
 "seen": "2026-12-24"
 },
@@ -372,6 +373,7 @@
 "seen": "2026-12-24"
 },
 "https://www.daad.de/en/studying-in-germany/phd-studies-research/phd-germany/detail/8990/?phd-id=8990": {
+"error": "2026-12-24: HTTPError",
 "fp": "47a24e6598139a10836bd751c97d3c45ec0a6042240739282698f82a7afef7ad",
 "seen": "2026-12-24"
 },
@@ -615,7 +617,7 @@
 "seen": "2026-12-24"
 },
 "https://www.tf.uni-freiburg.de/en/study-programs/embedded-systems/m-sc-embedded-systems-engineering": {
-"fp": "604356b0e5c5a9283cdd89a62422ea377c219683d9fbb520378612b6b860b0b4",
+"fp": "b87a84e4232a05ef4c331917a128a00e788e77fc8e53207d4c5da7fdab94efdc",
 "seen": "2026-12-24"
 },
 "https://www.torontomu.ca/graduate/programs/electrical-computer-engineering/": {
