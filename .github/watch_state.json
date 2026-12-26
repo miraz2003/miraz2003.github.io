@@ -71,9 +71,8 @@
 "seen": "2026-12-26"
 },
 "https://degrees.asu.edu/masters-phd/major/ASU00/ESCENCMS": {
-"error": "2026-12-26: TimeoutError",
 "fp": "0258b9d981ee2ff92b554ec033a9d5ad72f6acaba264ee81f75ac5a4c08b9c51",
-"seen": "2026-12-25"
+"seen": "2026-12-26"
 },
 "https://degrees.asu.edu/masters-phd/major/ASU00/ESRASMS/robotics-and-autonomous-systems-ms": {
 "fp": "25a8323d041da84a38308c263854f86ce6b06dba7d9aa766f431ef9e0da1079a",
@@ -365,14 +364,15 @@
 "seen": "2026-12-26"
 },
 "https://www.curtin.edu.au/study/offering/course-pg-master-of-professional-engineering--mc-proeng/": {
-"fp": "e13d9f3680acf74bd83ff3dd20322ff322f63548f6a060c8a84bbac0943d4e33",
+"fp": "886fef687711d0558293ceade459dda1be044cb6cbcba8580dc8a3c784c117b4",
 "seen": "2026-12-26"
 },
 "https://www.curtin.edu.au/study/offering/course-pg-master-of-professional-engineering--mc-proeng/?region=int": {
-"fp": "0b0d9bc00bb18b110917359987ead474137590c56018fbd312a7600abb9a7472",
+"fp": "3bcd00cced38ef723f9af4b0c48f99e9d25d14d5aadad530486eb98f5c83d8d0",
 "seen": "2026-12-26"
 },
 "https://www.daad.de/en/studying-in-germany/phd-studies-research/phd-germany/detail/8990/?phd-id=8990": {
+"error": "2026-12-26: HTTPError",
 "fp": "47a24e6598139a10836bd751c97d3c45ec0a6042240739282698f82a7afef7ad",
 "seen": "2026-12-26"
 },
@@ -497,7 +497,7 @@
 "seen": "2026-12-26"
 },
 "https://www.mastereit.polimi.it/intelligent-chips-systems/": {
-"error": "2026-12-10: HTTPError"
+"error": "2026-12-26: HTTPError"
 },
 "https://www.mcgill.ca/gradapplicants/programs/electrical-and-computer-engineering": {
 "fp": "64b378c30dbab1ba3da16b1a0b0feaa87bda97007b44ba5f57d502860d90b98a",
