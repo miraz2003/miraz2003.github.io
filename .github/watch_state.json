@@ -372,7 +372,6 @@
 "seen": "2026-12-27"
 },
 "https://www.daad.de/en/studying-in-germany/phd-studies-research/phd-germany/detail/8990/?phd-id=8990": {
-"error": "2026-12-27: HTTPError",
 "fp": "47a24e6598139a10836bd751c97d3c45ec0a6042240739282698f82a7afef7ad",
 "seen": "2026-12-27"
 },
@@ -450,15 +449,15 @@
 },
 "https://www.fau.eu/degree-program/autonomy-technologies-m-sc/": {
 "fp": "cbcab62d4223f7b65beb160b2bb45fc7b234deeff6fdb3372bcb6a5a7641aeba",
-"seen": "2026-12-26"
+"seen": "2026-12-27"
 },
 "https://www.fau.eu/degree-program/information-and-communication-technology-iuk-m-sc/": {
 "fp": "d94eb68ee6485b8ff0c71f5b3c43aa2461cfb9dda1a61f733d1aaed4615dc234",
-"seen": "2026-12-26"
+"seen": "2026-12-27"
 },
 "https://www.fau.eu/studiengang/information-and-communication-technology-iuk-m-sc/": {
 "fp": "d94eb68ee6485b8ff0c71f5b3c43aa2461cfb9dda1a61f733d1aaed4615dc234",
-"seen": "2026-12-26"
+"seen": "2026-12-27"
 },
 "https://www.gla.ac.uk/postgraduate/taught/electronicselectricalengineering/": {
 "fp": "36c78a25f902dd85f9e90e9f921e9c250fe6cdc2d00b9bc61460981c08895055",
