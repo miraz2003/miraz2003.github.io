@@ -364,14 +364,15 @@
 "seen": "2026-12-27"
 },
 "https://www.curtin.edu.au/study/offering/course-pg-master-of-professional-engineering--mc-proeng/": {
-"fp": "886fef687711d0558293ceade459dda1be044cb6cbcba8580dc8a3c784c117b4",
+"fp": "a5a4b7baf7322fda2dbe9bbedfd415d02f46e259e56c3785919426182f41b1e1",
 "seen": "2026-12-27"
 },
 "https://www.curtin.edu.au/study/offering/course-pg-master-of-professional-engineering--mc-proeng/?region=int": {
-"fp": "3bcd00cced38ef723f9af4b0c48f99e9d25d14d5aadad530486eb98f5c83d8d0",
+"fp": "145beb4a518a7e2d93c57e7f2aebde41ae4a1ea2fa7cbbf3ab8852f79c72089d",
 "seen": "2026-12-27"
 },
 "https://www.daad.de/en/studying-in-germany/phd-studies-research/phd-germany/detail/8990/?phd-id=8990": {
+"error": "2026-12-27: HTTPError",
 "fp": "47a24e6598139a10836bd751c97d3c45ec0a6042240739282698f82a7afef7ad",
 "seen": "2026-12-27"
 },
