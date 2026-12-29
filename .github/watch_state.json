@@ -364,11 +364,11 @@
 "seen": "2026-12-29"
 },
 "https://www.curtin.edu.au/study/offering/course-pg-master-of-professional-engineering--mc-proeng/": {
-"fp": "99a05635805561aa07136ce699dfddd7951a19b95052718c56045e49a6160d58",
+"fp": "6694ed5ad8f7818bb2ab5c43a415d011b97f44ea19b3cd40be4a6f7758f3722a",
 "seen": "2026-12-29"
 },
 "https://www.curtin.edu.au/study/offering/course-pg-master-of-professional-engineering--mc-proeng/?region=int": {
-"fp": "456e9f7454acad3f11443033939677fb665f2e039d383264bf99cfd29a277b16",
+"fp": "5085ebaba87917c87337c873dc65de950b99161ebbdd7fc9088c7f159cf6d6e5",
 "seen": "2026-12-29"
 },
 "https://www.daad.de/en/studying-in-germany/phd-studies-research/phd-germany/detail/8990/?phd-id=8990": {
@@ -719,6 +719,7 @@
 "seen": "2026-12-22"
 },
 "https://www.uwindsor.ca/graduate-studies/320/electrical-engineering": {
+"error": "2026-12-29: TimeoutError",
 "fp": "41972e416bab8df8b1e26db511f4800670e74f78cd82fdc11bff4161f44439b8",
 "seen": "2026-12-29"
 },
