@@ -71,14 +71,12 @@
 "seen": "2026-12-30"
 },
 "https://degrees.asu.edu/masters-phd/major/ASU00/ESCENCMS": {
-"error": "2026-12-30: TimeoutError",
 "fp": "0258b9d981ee2ff92b554ec033a9d5ad72f6acaba264ee81f75ac5a4c08b9c51",
-"seen": "2026-12-29"
+"seen": "2026-12-30"
 },
 "https://degrees.asu.edu/masters-phd/major/ASU00/ESRASMS/robotics-and-autonomous-systems-ms": {
-"error": "2026-12-30: TimeoutError",
 "fp": "25a8323d041da84a38308c263854f86ce6b06dba7d9aa766f431ef9e0da1079a",
-"seen": "2026-12-29"
+"seen": "2026-12-30"
 },
 "https://ece.engin.umich.edu/academics/graduate-programs/prospective-grad-students/grad-faqs/": {
 "error": "2026-12-30: HTTPError"
@@ -366,14 +364,15 @@
 "seen": "2026-12-30"
 },
 "https://www.curtin.edu.au/study/offering/course-pg-master-of-professional-engineering--mc-proeng/": {
-"fp": "6694ed5ad8f7818bb2ab5c43a415d011b97f44ea19b3cd40be4a6f7758f3722a",
+"fp": "5b1cb86299ac7307d64a84753385b345d2230be0f85013b1ee02d7c07929a633",
 "seen": "2026-12-30"
 },
 "https://www.curtin.edu.au/study/offering/course-pg-master-of-professional-engineering--mc-proeng/?region=int": {
-"fp": "5085ebaba87917c87337c873dc65de950b99161ebbdd7fc9088c7f159cf6d6e5",
+"fp": "c7c96e4f519571fba7d67b843ec71ab9c3df1262cb03044fd3868eff9d4e69e7",
 "seen": "2026-12-30"
 },
 "https://www.daad.de/en/studying-in-germany/phd-studies-research/phd-germany/detail/8990/?phd-id=8990": {
+"error": "2026-12-30: URLError",
 "fp": "47a24e6598139a10836bd751c97d3c45ec0a6042240739282698f82a7afef7ad",
 "seen": "2026-12-30"
 },
@@ -515,9 +514,8 @@
 "seen": "2026-12-05"
 },
 "https://www.newcastle.edu.au/degrees/master-professional-engineering-electrical-electronic": {
-"error": "2026-12-30: HTTPError",
 "fp": "bfd2ef3d9a5b56732c4abc0a1334f540159998f865b5bf3cbbcfa3df40496120",
-"seen": "2026-12-22"
+"seen": "2026-12-30"
 },
 "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/automation-and-control-engineering": {
 "fp": "c531d03437a60794aa78650a1fe262fa4e741182efc12e4a19d4ab05167c303c",
@@ -536,6 +534,7 @@
 "seen": "2026-12-15"
 },
 "https://www.polito.it/didattica/dottorato-di-ricerca-e-scuola-di-specializzazione/ammissione-al-dottorato/ammissione/bando-di-concorso": {
+"error": "2026-12-30: URLError",
 "fp": "7dc86be7646003a9c17d67455a9de09b3ccb527f2147dc53c905c3b061c3b1ce",
 "seen": "2026-12-30"
 },
