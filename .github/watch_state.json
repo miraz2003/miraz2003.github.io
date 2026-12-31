@@ -258,6 +258,7 @@
 "seen": "2026-12-31"
 },
 "https://tu-dresden.de/sins/1884": {
+"error": "2026-12-31: TimeoutError",
 "fp": "f458925479d9a5c6fbeb90b1d2962e7322cf926b60b74e40b8dd2a748048ca36",
 "seen": "2026-12-31"
 },
@@ -372,6 +373,7 @@
 "seen": "2026-12-31"
 },
 "https://www.daad.de/en/studying-in-germany/phd-studies-research/phd-germany/detail/8990/?phd-id=8990": {
+"error": "2026-12-31: HTTPError",
 "fp": "47a24e6598139a10836bd751c97d3c45ec0a6042240739282698f82a7afef7ad",
 "seen": "2026-12-31"
 },
@@ -683,7 +685,7 @@
 "seen": "2026-12-31"
 },
 "https://www.uow.edu.au/study/courses/master-of-engineering/?major=44182": {
-"fp": "db8f364d3382810fadeeb60c3446c3301afdfd4d3f3cc905db0e1cc45f1786c5",
+"fp": "50c7a5f0fbb3f68bcf9723d389e05d60846eb8337bd65cd756a36ae40a0920f6",
 "seen": "2026-12-31"
 },
 "https://www.uow.edu.au/study/courses/master-of-engineering/?major=44187&students=international&campus=Wollongong&year=2026": {
@@ -695,19 +697,19 @@
 "seen": "2026-12-31"
 },
 "https://www.uow.edu.au/study/courses/master-of-philosophy---eis/?major=44231": {
-"fp": "0ace08c5c7c2813aa7604052ef7f76e26dceaa4ea3c8189cbf5611cf84956e18",
+"fp": "38af42f10013ee4b79477f1a58103a91c54f5c6da792341b52b5a035620c5261",
 "seen": "2026-12-31"
 },
 "https://www.uts.edu.au/course/C04271": {
-"fp": "c360bda5a0666358f7a0ae1f10a318c4700c8de881c951c0c1aec1d291ecf06a",
+"fp": "3fad18dd2715f6dca594b9d63fbfcfb6b87ed093ef0c6357c4b548811bd0baf3",
 "seen": "2026-12-31"
 },
 "https://www.uts.edu.au/courses/master-of-engineering-extension": {
-"fp": "c360bda5a0666358f7a0ae1f10a318c4700c8de881c951c0c1aec1d291ecf06a",
+"fp": "3fad18dd2715f6dca594b9d63fbfcfb6b87ed093ef0c6357c4b548811bd0baf3",
 "seen": "2026-12-31"
 },
 "https://www.uts.edu.au/courses/master-of-professional-engineering": {
-"fp": "c360bda5a0666358f7a0ae1f10a318c4700c8de881c951c0c1aec1d291ecf06a",
+"fp": "3fad18dd2715f6dca594b9d63fbfcfb6b87ed093ef0c6357c4b548811bd0baf3",
 "seen": "2026-12-31"
 },
 "https://www.uvic.ca/ecs/ece/future/graduate/masc/index.php": {
