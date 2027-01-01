@@ -21,11 +21,11 @@
 },
 "https://australiaawardsbangladesh.org/": {
 "fp": "d21e9870f960da99a40ca87e6fe87424cfc5f27954f4f3129d9d570133932012",
-"seen": "2026-12-31"
+"seen": "2027-01-01"
 },
 "https://australiaawardssouthasiamongolia.org/scholarships/": {
 "fp": "bf227fce5d2a5c0d376dc178234a7f8220f917b5fbb0e25886fcfa6aab55127e",
-"seen": "2026-12-31"
+"seen": "2027-01-01"
 },
 "https://autonomy.illinois.edu/education/meng/admissions": {
 "fp": "1177d97fc57c03eb598d8089fb9fd4e13da97f370d2b9bc05b36cf250a8197aa",
@@ -364,15 +364,15 @@
 "seen": "2027-01-01"
 },
 "https://www.curtin.edu.au/study/offering/course-pg-master-of-professional-engineering--mc-proeng/": {
-"fp": "f0a8bfceef4cd016dd09ac8bb6ae148738c28d6c6c9fed5a0bfd2ce4dbf953f8",
+"fp": "da5fcadb9bda4e5d483327c4fbbdce1105b3c1c1ba3f4e4a8ea131cf2698ea60",
 "seen": "2027-01-01"
 },
 "https://www.curtin.edu.au/study/offering/course-pg-master-of-professional-engineering--mc-proeng/?region=int": {
-"fp": "f151866b63c2ba3adbbe5bc488eab2ecd64b761e53d96cbe169a274302215e24",
+"fp": "1cc4d3a7dc9909e648044be7f06b68db06fe9a12534937806aee27095d10ad40",
 "seen": "2027-01-01"
 },
 "https://www.daad.de/en/studying-in-germany/phd-studies-research/phd-germany/detail/8990/?phd-id=8990": {
-"error": "2027-01-01: URLError",
+"error": "2027-01-01: HTTPError",
 "fp": "47a24e6598139a10836bd751c97d3c45ec0a6042240739282698f82a7afef7ad",
 "seen": "2026-12-31"
 },
@@ -389,6 +389,7 @@
 "seen": "2027-01-01"
 },
 "https://www.ece.ufl.edu/admissions/graduate": {
+"error": "2027-01-01: TimeoutError",
 "fp": "2697d2f8d39dbb1ef26e677b6110a1041adfa75fe1a834c236fe36cd3a001d68",
 "seen": "2027-01-01"
 },
@@ -514,6 +515,7 @@
 "seen": "2026-12-05"
 },
 "https://www.newcastle.edu.au/degrees/master-professional-engineering-electrical-electronic": {
+"error": "2027-01-01: HTTPError",
 "fp": "bfd2ef3d9a5b56732c4abc0a1334f540159998f865b5bf3cbbcfa3df40496120",
 "seen": "2027-01-01"
 },
@@ -639,7 +641,7 @@
 "seen": "2027-01-01"
 },
 "https://www.uni-hannover.de/en/studium/studienangebot/info/studiengang/detail/microelectronics-engineering-electrical-engineering-and-information-technology-track": {
-"fp": "de6da3a49b616c0b3107736d74ab6c4b1e5dcd669a05e6276b7ce4be5b075caf",
+"fp": "0b3359342b488b598fcc56ee170cadf426351cf78b3245a41d44fcfcdef416ac",
 "seen": "2027-01-01"
 },
 "https://www.uni-stuttgart.de/en/study/master-programs/engineering-cybernetics-m.sc./": {
